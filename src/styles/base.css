@@ -1,0 +1,30 @@
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-offwhite);
+    color: var(--color-preto);
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-offwhite);
+    color: var(--color-preto);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-editorial);
+  }
+
+  ::selection {
+    background-color: var(--color-preto);
+    color: var(--color-offwhite);
+  }
+
+  :focus-visible {
+    outline: 1.5px solid var(--color-preto);
+    outline-offset: 2px;
+  }
+}

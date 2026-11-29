@@ -1,0 +1,15 @@
+# Ellos Pratas — Configuração de rastreamento (robots.txt)
+# Permite rastreamento completo das páginas públicas, CSS, JS e imagens para renderização.
+
+User-agent: *
+Allow: /
+Disallow: /public/pages/produto.html
+
+# Descoberta de conteúdo para pesquisa em IA (OpenAI Search)
+User-agent: OAI-SearchBot
+Allow: /
+
+# Nota: GPTBot (rastreamento para treinamento) não é bloqueado automaticamente.
+# A decisão sobre treinamento deve ser revisada separadamente pela administração do domínio.
+
+Sitemap: https://ellospratas.com.br/public/sitemap.xml

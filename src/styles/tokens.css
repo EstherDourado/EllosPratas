@@ -1,0 +1,13 @@
+/* Design Tokens — Ellos Pratas */
+:root {
+  --color-offwhite: #F8F6F4;
+  --color-areia: #EAE7E3;
+  --color-prata: #C8C5C1;
+  --color-cinza: #77736F;
+  --color-preto: #11100F;
+  --color-branco: #FFFFFF;
+
+  --font-editorial: 'Cormorant Garamond', Georgia, Cambria, serif;
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

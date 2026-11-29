@@ -1,0 +1,56 @@
+{
+  "brandName": "Ellos Pratas",
+  "slogan": "Joias que te fazem brilhar.",
+  "positioning": "De São Paulo para todo o Brasil.",
+  "siteUrl": "https://ellospratas.com.br",
+  "lastModified": "2026-11-29",
+  "channels": {
+    "whatsappNumber": "5511920581143",
+    "whatsappCatalogUrl": "https://wa.me/c/5511920581143",
+    "instagramHandle": "@ellospratas_",
+    "instagramUrl": "https://www.instagram.com/ellospratas_/"
+  },
+  "promo": {
+    "freeShippingThreshold": 299,
+    "pixDiscountPercent": 5,
+    "customMessage": null
+  },
+  "stores": [
+    {
+      "id": "loja-1",
+      "unitNumber": "01",
+      "name": "Ellos Pratas — Loja 1",
+      "shortLabel": "Loja 1",
+      "streetAddress": "Estrada do Lageado Velho, 1013",
+      "city": "São Paulo",
+      "state": "SP",
+      "country": "BR",
+      "neighborhood": null,
+      "postalCode": null,
+      "phone": null,
+      "hours": null,
+      "image": "src/assets/images/hero-ellos-pratas-joias-prata-925.webp",
+      "imageAlt": "Atendimento editorial Ellos Pratas — Unidade Estrada do Lageado Velho",
+      "imageWidth": 1600,
+      "imageHeight": 1008
+    },
+    {
+      "id": "loja-2",
+      "unitNumber": "02",
+      "name": "Ellos Pratas — Loja 2",
+      "shortLabel": "Loja 2",
+      "streetAddress": "Av. Damas Entre Verdes, 86",
+      "city": "São Paulo",
+      "state": "SP",
+      "country": "BR",
+      "neighborhood": null,
+      "postalCode": null,
+      "phone": null,
+      "hours": null,
+      "image": "src/assets/images/par-aliancas-prata-925-classicas.webp",
+      "imageAlt": "Joias e alianças em prata 925 — Unidade Av. Damas Entre Verdes",
+      "imageWidth": 800,
+      "imageHeight": 1000
+    }
+  ]
+}

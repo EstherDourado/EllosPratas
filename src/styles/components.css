@@ -1,0 +1,80 @@
+@layer components {
+  .container-editorial {
+    @apply mx-auto w-full max-w-[1360px] px-4 sm:px-6 lg:px-10;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2.5 bg-preto text-branco border border-preto px-6 py-3.5 text-[11px] font-medium uppercase tracking-editorial rounded-subtle transition-colors duration-300 ease-editorial hover:bg-branco hover:text-preto;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2.5 bg-transparent text-preto border border-preto px-6 py-3.5 text-[11px] font-medium uppercase tracking-editorial rounded-subtle transition-colors duration-300 ease-editorial hover:bg-preto hover:text-branco;
+  }
+
+  .btn-ghost-editorial {
+    @apply inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-editorial text-preto border-b border-preto/60 pb-1 transition-all duration-300 hover:border-preto hover:gap-3;
+  }
+
+  .filter-pill {
+    @apply inline-flex items-center justify-center px-3.5 py-2 text-[10px] sm:text-[11px] font-medium uppercase tracking-[0.12em] border border-prata bg-branco text-preto rounded-subtle transition-colors duration-200 hover:border-preto cursor-pointer whitespace-nowrap;
+  }
+
+  .filter-pill-active {
+    @apply bg-preto text-branco border-preto hover:bg-preto hover:text-branco;
+  }
+
+  .product-card-img-wrap {
+    @apply relative overflow-hidden bg-areia/60 aspect-[4/4.4] sm:aspect-[4/5] rounded-subtle;
+  }
+
+  .product-card-img {
+    @apply h-full w-full object-cover transition-transform duration-700 ease-editorial group-hover:scale-[1.04];
+  }
+
+  .badge-novo {
+    @apply absolute top-1.5 left-1.5 sm:top-2.5 sm:left-2.5 z-10 bg-branco/95 text-preto px-1.5 py-0.5 sm:px-2.5 sm:py-1 text-[8px] sm:text-[9px] font-medium uppercase tracking-[0.12em] sm:tracking-[0.16em] border border-areia rounded-subtle;
+  }
+
+  .badge-promo {
+    @apply absolute top-1.5 right-1.5 sm:top-2.5 sm:right-2.5 z-10 bg-preto text-branco px-1.5 py-0.5 sm:px-2 sm:py-1 text-[8px] sm:text-[9px] font-medium uppercase tracking-[0.1em] sm:tracking-[0.14em] rounded-subtle;
+  }
+
+  .nav-dropdown-panel {
+    @apply invisible opacity-0 translate-y-1.5 pointer-events-none transition-all duration-200 ease-editorial;
+  }
+
+  .nav-item-has-dropdown:hover .nav-dropdown-panel,
+  .nav-item-has-dropdown:focus-within .nav-dropdown-panel,
+  .nav-item-has-dropdown.is-open .nav-dropdown-panel {
+    @apply visible opacity-100 translate-y-0 pointer-events-auto;
+  }
+}
+
+/* Custom scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.filter-scrollbar {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-prata) var(--color-areia);
+}
+.filter-scrollbar::-webkit-scrollbar {
+  height: 4px;
+}
+.filter-scrollbar::-webkit-scrollbar-track {
+  background-color: var(--color-areia);
+  border-radius: 9999px;
+}
+.filter-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--color-prata);
+  border-radius: 9999px;
+}
+.filter-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-cinza);
+}

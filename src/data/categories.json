@@ -1,0 +1,93 @@
+[
+  {
+    "id": "colares",
+    "slug": "colares",
+    "name": "Colares",
+    "navLabel": "Colares",
+    "image": "src/assets/images/colar-prata-925-trevo-malaquita.webp",
+    "imageAlt": "Colar em prata 925 com pingentes de trevo em malaquita verde sobre madeira natural",
+    "width": 648,
+    "height": 811,
+    "seoTitle": "Colares em Prata 925 | Ellos Pratas — São Paulo para todo o Brasil",
+    "seoDescription": "Explore colares em prata 925 da Ellos Pratas: colar trevo malaquita, ponto de luz, coração cravejado e elos minimalistas. Envio de São Paulo para todo o Brasil.",
+    "editorialIntro": "Dos modelos delicados com ponto de luz às composições marcantes com malaquita e corações cravejados, nossos colares em prata 925 iluminam o colo com leveza e acabamento atemporal."
+  },
+  {
+    "id": "pulseiras",
+    "slug": "pulseiras",
+    "name": "Pulseiras",
+    "navLabel": "Pulseiras",
+    "image": "src/assets/images/pulseira-prata-925-trevo-malaquita.webp",
+    "imageAlt": "Pulseira em prata 925 com trevos em malaquita verde sobre base de veludo cinza",
+    "width": 671,
+    "height": 838,
+    "seoTitle": "Pulseiras em Prata 925 Femininas e Masculinas | Ellos Pratas",
+    "seoDescription": "Confira pulseiras em prata 925 femininas e masculinas na Ellos Pratas: pulseira trevo malaquita, grumet 8mm e elo português. Compre de São Paulo para todo o Brasil.",
+    "editorialIntro": "Peças femininas e masculinas com elos polidos, trevos em malaquita e correntes grumet em prata 925, criadas para acompanhar o ritmo de cada dia."
+  },
+  {
+    "id": "brincos",
+    "slug": "brincos",
+    "name": "Brincos",
+    "navLabel": "Brincos",
+    "image": "src/assets/images/brinco-prata-925-arvore-da-vida.webp",
+    "imageAlt": "Brinco Árvore da Vida em prata 925 apresentado em cartela oficial da Ellos Pratas",
+    "width": 392,
+    "height": 491,
+    "seoTitle": "Brincos em Prata 925 | Argolas e Pontos Delicados — Ellos Pratas",
+    "seoDescription": "Descubra brincos em prata 925 na Ellos Pratas: brinco Árvore da Vida, argolas tubo e modelos clássicos com acabamento polido. Entregas para todo o Brasil.",
+    "editorialIntro": "Argolas de traço limpo e brincos simbólicos em prata 925 que enquadram o rosto com delicadeza, conforto e brilho discreto."
+  },
+  {
+    "id": "chokers",
+    "slug": "chokers",
+    "name": "Chokers",
+    "navLabel": "Chokers",
+    "image": "src/assets/images/choker-prata-925-fita-laminada.webp",
+    "imageAlt": "Choker fita laminada em prata 925 com caimento fluido sobre superfície neutra",
+    "width": 800,
+    "height": 1000,
+    "seoTitle": "Chokers em Prata 925 | Fita Laminada e Modelos Autorais — Ellos Pratas",
+    "seoDescription": "Chokers em prata 925 com brilho espelhado, incluindo choker fita laminada para usar sozinha ou em mix de colares. Ellos Pratas — São Paulo para todo o Brasil.",
+    "editorialIntro": "O caimento fluido da prata 925 junto ao pescoço: chokers fita laminada pensadas para brilhar sozinhas ou construir camadas sofisticadas."
+  },
+  {
+    "id": "aneis",
+    "slug": "aneis",
+    "name": "Anéis",
+    "navLabel": "Anéis",
+    "image": "src/assets/images/anel-prata-925-solitario-zirconia.webp",
+    "imageAlt": "Mulher usando anel solitário em prata 925 sob iluminação natural suave",
+    "width": 800,
+    "height": 1000,
+    "seoTitle": "Anéis em Prata 925 Femininos e Masculinos | Ellos Pratas",
+    "seoDescription": "Encontre anéis em prata 925 na Ellos Pratas: anel solitário zircônia, anel masculino chapa e modelos versáteis. De São Paulo para todo o Brasil.",
+    "editorialIntro": "Linhas limpas, solitários luminosos e peças masculinas de presença marcante. Anéis em prata 925 pensados para atravessar gerações."
+  },
+  {
+    "id": "aliancas",
+    "slug": "aliancas",
+    "name": "Alianças",
+    "navLabel": "Alianças",
+    "image": "src/assets/images/par-aliancas-prata-925-classicas.webp",
+    "imageAlt": "Mãos usando alianças e anéis minimalistas em prata 925 sobre fundo areia",
+    "width": 800,
+    "height": 1000,
+    "seoTitle": "Alianças em Prata 925 | Compromisso e Namoro — Ellos Pratas",
+    "seoDescription": "Alianças em prata 925 com conforto anatômico e acabamento polido na Ellos Pratas. Atendimento especializado em São Paulo com envio para todo o Brasil.",
+    "editorialIntro": "Símbolos de conexão verdadeira. Nossas alianças em prata 925 unem design clássico, conforto anatômico e brilho sereno para celebrar sua história."
+  },
+  {
+    "id": "aliancas-personalizadas",
+    "slug": "aliancas-personalizadas",
+    "name": "Alianças Personalizadas",
+    "navLabel": "Alianças Personalizadas",
+    "image": "src/assets/images/alianca-prata-925-personalizada-gravacao.webp",
+    "imageAlt": "Mãos entrelaçadas exibindo anel e aliança personalizada com gravação de iniciais em prata 925",
+    "width": 800,
+    "height": 1000,
+    "seoTitle": "Alianças Personalizadas em Prata 925 em São Paulo | Ellos Pratas",
+    "seoDescription": "Crie alianças personalizadas em prata 925 com gravação sob medida na Ellos Pratas. Atendimento consultivo via WhatsApp e nas lojas físicas em São Paulo.",
+    "editorialIntro": "Cada história merece detalhes únicos. Personalize largura, acabamento e gravação especial em prata 925 com acompanhamento próximo da nossa equipe."
+  }
+]

@@ -1,0 +1,45 @@
+/* Progressive reveal animation (accessible by default) */
+.reveal-on-scroll {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.65s var(--ease-editorial), transform 0.65s var(--ease-editorial);
+}
+
+.js-enabled .reveal-on-scroll:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+/* Accordion details styling */
+details.editorial-faq summary {
+  list-style: none;
+}
+details.editorial-faq summary::-webkit-details-marker {
+  display: none;
+}
+details.editorial-faq[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* Drawer animations */
+.drawer-backdrop {
+  transition: opacity 0.3s ease;
+}
+.drawer-panel {
+  transition: transform 0.35s var(--ease-editorial);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .js-enabled .reveal-on-scroll:not(.is-visible) {
+    opacity: 1;
+    transform: none;
+  }
+}
