@@ -37,7 +37,7 @@
     if (!container) return;
 
     const params = new URLSearchParams(global.location.search);
-    const slug = params.get("slug") || "pulseira-trevo-malaquita";
+    const slug = params.get("slug") || "colar-trevo-esmeralda";
     const root = Ellos.formatters?.getRootPrefix() || "../../";
     const formatBRL = Ellos.formatters?.formatBRL || ((v) => "R$ " + Number(v).toFixed(2).replace(".", ","));
 

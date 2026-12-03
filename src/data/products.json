@@ -1,201 +1,465 @@
 [
   {
     "id": "EP-001",
-    "slug": "pulseira-trevo-malaquita",
-    "name": "Pulseira Trevo Malaquita",
-    "collectionName": "Pulseira Trevo",
-    "category": "pulseiras",
-    "categoryLabel": "Pulseiras",
-    "gender": "feminino",
-    "occasions": ["presentes", "essenciais"],
-    "price": 189.90,
-    "previousPrice": 229.90,
-    "installments": "ou 3x de R$ 63,30 sem juros",
-    "isNew": true,
-    "featured": true,
-    "inCollectionsGrid": true,
-    "availability": "InStock",
-    "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/pulseira-prata-925-trevo-malaquita.webp",
-    "imageAlt": "Pulseira Trevo Malaquita em prata 925 com cinco pingentes de trevo verde-esmeralda e extensor com marcação S925",
-    "width": 671,
-    "height": 838,
-    "gallery": [
-      {
-        "src": "src/assets/images/pulseira-prata-925-trevo-malaquita.webp",
-        "alt": "Pulseira Trevo Malaquita em prata 925 com detalhes em verde malaquita sobre base de veludo cinza",
-        "width": 671,
-        "height": 838
-      },
-      {
-        "src": "src/assets/images/colar-prata-925-trevo-malaquita.webp",
-        "alt": "Composição da linha Trevo Malaquita em prata 925 com acabamento detalhado nas bordas",
-        "width": 648,
-        "height": 811
-      }
-    ],
-    "shortDescription": "Delicadeza e contraste marcante em prata 925 com cinco trevos em tonalidade malaquita e corrente ajustável.",
-    "description": "A Pulseira Trevo Malaquita traduz elegância contemporânea em cada detalhe. Confeccionada em prata 925 com acabamento delicadamente perlado ao redor de cada trevo, combina o brilho luminoso da prata com o verde profundo de inspiração malaquita. Possui fecho lagosta e extensor com plaquinha S925 para ajuste confortável ao pulso, sendo ideal para uso diário ou para compor um conjunto sofisticado com o Colar Trevo Malaquita.",
-    "specs": {
-      "Material": "Prata 925 legítima",
-      "Acabamento": "Polido com borda perlada",
-      "Detalhes": "5 pingentes em formato trevo tom malaquita",
-      "Fecho": "Lagosta com corrente extensora",
-      "Indicação": "Feminino · Uso diário e ocasiões especiais"
-    },
-    "seoTitle": "Pulseira Trevo Malaquita em Prata 925 | Ellos Pratas",
-    "seoDescription": "Compre a Pulseira Trevo Malaquita em prata 925 na Ellos Pratas. Acabamento refinado, extensor ajustável e envio de São Paulo para todo o Brasil."
-  },
-  {
-    "id": "EP-002",
-    "slug": "colar-trevo-malaquita",
-    "name": "Colar Trevo Malaquita",
-    "collectionName": "Colar Trevo",
+    "slug": "colar-trevo-esmeralda",
+    "name": "Colar Trevo Esmeralda",
+    "collectionName": "Trevo Esmeralda",
     "category": "colares",
     "categoryLabel": "Colares",
     "gender": "feminino",
     "occasions": ["presentes", "essenciais"],
-    "price": 249.90,
-    "previousPrice": null,
-    "installments": "ou 3x de R$ 83,30 sem juros",
+    "price": 119.90,
+    "previousPrice": 139.90,
+    "installments": "ou 3x de R$ 39,97 sem juros",
     "isNew": true,
     "featured": true,
     "inCollectionsGrid": true,
     "availability": "InStock",
     "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/colar-prata-925-trevo-malaquita.webp",
-    "imageAlt": "Colar Trevo Malaquita em prata 925 com pingentes de trevo verde dispostos ao longo da corrente",
-    "width": 648,
-    "height": 811,
+    "image": "src/assets/images/colar-prata-925-trevo-esmeralda.webp",
+    "imageAlt": "Colar Trevo Esmeralda em prata 925 com corrente veneziana e pingente de quatro folhas em zircônias verdes lapidação coração",
+    "width": 800,
+    "height": 1000,
     "gallery": [
       {
-        "src": "src/assets/images/colar-prata-925-trevo-malaquita.webp",
-        "alt": "Colar Trevo Malaquita em prata 925 sobre superfície de madeira clara",
-        "width": 648,
-        "height": 811
+        "src": "src/assets/images/colar-prata-925-trevo-esmeralda.webp",
+        "alt": "Colar Trevo Esmeralda em prata 925 com zircônias verde-esmeralda",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "src/assets/images/pulseira-prata-925-trevo-malaquita.webp",
-        "alt": "Detalhe da coleção Trevo Malaquita em prata 925 para combinação de colar e pulseira",
-        "width": 671,
-        "height": 838
+        "src": "src/assets/images/colar-prata-925-trevo-madreperola.webp",
+        "alt": "Variação da coleção Trevo em prata 925 da Ellos Pratas",
+        "width": 800,
+        "height": 1000
       }
     ],
-    "shortDescription": "Corrente delicada em prata 925 intercalada por trevos em tom malaquita que iluminam o colo com sofisticação.",
-    "description": "O Colar Trevo Malaquita é uma peça de presença leve e inconfundível. Com corrente fina em prata 925 e pingentes de trevo distribuídos em harmonia, valoriza tanto produções minimalistas quanto composições em camadas com chokers lisas. Uma escolha memorável para presentear ou elevar o porta-joias pessoal.",
+    "shortDescription": "Pingente trevo de quatro folhas formado por corações em zircônia verde-esmeralda sobre corrente veneziana em prata 925.",
+    "description": "O Colar Trevo Esmeralda une simbolismo e luminosidade em uma joia marcante. O pingente em prata 925 traz quatro zircônias lapidação coração em tom verde-esmeralda intenso, suspenso em passador trabalhado e corrente veneziana delicada. Ideal para iluminar o colo no dia a dia ou presentear com significado.",
     "specs": {
       "Material": "Prata 925 legítima",
-      "Acabamento": "Polido com moldura detalhada",
-      "Detalhes": "Pingentes trevo em tonalidade malaquita",
-      "Estilo": "Clássico editorial · Ideal para mix de colares",
-      "Indicação": "Feminino"
+      "Pedras": "4 zircônias lapidação coração verde-esmeralda",
+      "Corrente": "Veneziana em prata 925",
+      "Acabamento": "Polido com passador texturizado",
+      "Indicação": "Feminino · Uso diário e presentes"
     },
-    "seoTitle": "Colar Trevo Malaquita em Prata 925 | Ellos Pratas",
-    "seoDescription": "Colar Trevo Malaquita em prata 925 com pingentes delicados e caimento elegante. Peça disponível na Ellos Pratas com envio de São Paulo para todo o Brasil."
+    "seoTitle": "Colar Trevo Esmeralda em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Trevo Esmeralda em prata 925 com zircônias verdes em formato coração. Compre na Ellos Pratas de São Paulo para todo o Brasil."
+  },
+  {
+    "id": "EP-002",
+    "slug": "colar-trevo-madreperola",
+    "name": "Colar Trevo Madrepérola",
+    "collectionName": "Trevo Madrepérola",
+    "category": "colares",
+    "categoryLabel": "Colares",
+    "gender": "feminino",
+    "occasions": ["presentes", "essenciais"],
+    "price": 109.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 36,63 sem juros",
+    "isNew": true,
+    "featured": true,
+    "inCollectionsGrid": true,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/colar-prata-925-trevo-madreperola.webp",
+    "imageAlt": "Colar Trevo Madrepérola em prata 925 com pingente rosado e borda trabalhada em esferas",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/colar-prata-925-trevo-madreperola.webp",
+        "alt": "Pingente trevo em madrepérola rosada com moldura perlada em prata 925",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "src/assets/images/colar-prata-925-trevo-esmeralda.webp",
+        "alt": "Outra opção da linha Trevo em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Delicado pingente trevo com acabamento madrepérola rosado e moldura perlada em prata 925.",
+    "description": "Feminino e atemporal, o Colar Trevo Madrepérola combina a suavidade nacarada rosada com a moldura delicadamente perlada em prata 925. Sua corrente de elos finos cria caimento leve, perfeito para uso solitário ou em composições com outros colares.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Detalhes": "Pingente trevo tom madrepérola rosado",
+      "Moldura": "Borda perlada com acabamento polido",
+      "Corrente": "Elos delicados em prata 925",
+      "Indicação": "Feminino · Essencial e romântico"
+    },
+    "seoTitle": "Colar Trevo Madrepérola em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Trevo Madrepérola em prata 925 com borda perlada e brilho suave. Disponível na Ellos Pratas com envio para todo o Brasil."
   },
   {
     "id": "EP-003",
-    "slug": "conjunto-grumet-masculino",
-    "name": "Conjunto Grumet Masculino",
-    "collectionName": "Conjunto Grumet",
+    "slug": "colar-gota-cravejada",
+    "name": "Colar Gota Cravejada",
+    "collectionName": "Gota Cravejada",
+    "category": "colares",
+    "categoryLabel": "Colares",
+    "gender": "feminino",
+    "occasions": ["presentes", "casamento", "essenciais"],
+    "price": 129.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 43,30 sem juros",
+    "isNew": true,
+    "featured": true,
+    "inCollectionsGrid": true,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/colar-prata-925-gota-cravejada.webp",
+    "imageAlt": "Colar Gota Cravejada em prata 925 com zircônia central lapidação gota e halo de microzircônias",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/colar-prata-925-gota-cravejada.webp",
+        "alt": "Pingente gota cristal com halo cravejado em prata 925",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "src/assets/images/colar-prata-925-medalha-cravejada.webp",
+        "alt": "Sugestão de combinação com peça cravejada em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Pingente gota em zircônia cristal envolvido por halo cravejado sobre corrente veneziana em prata 925.",
+    "description": "Sofisticado e radiante, o Colar Gota Cravejada traz uma zircônia central em lapidação gota cercada por um halo de pequenas pedras cintilantes. Uma joia clássica de alta joalheria para festas, casamentos e presentes inesquecíveis.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Pedras": "Zircônia cristal lapidação gota + halo cravejado",
+      "Corrente": "Veneziana em prata 925",
+      "Acabamento": "Alto brilho",
+      "Indicação": "Feminino · Ocasiões especiais e presentes"
+    },
+    "seoTitle": "Colar Gota Cravejada em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Gota Cravejada em prata 925 com zircônia cristal e halo brilhante. Compre na Ellos Pratas com envio de São Paulo para todo o Brasil."
+  },
+  {
+    "id": "EP-004",
+    "slug": "corrente-grumet-prata-925",
+    "name": "Corrente Grumet Prata 925",
+    "collectionName": "Corrente Grumet",
     "category": "colares",
     "categoryLabel": "Colares",
     "gender": "masculino",
     "occasions": ["presentes", "essenciais"],
-    "price": 489.90,
+    "price": 149.90,
     "previousPrice": null,
-    "installments": "ou 3x de R$ 163,30 sem juros",
+    "installments": "ou 3x de R$ 49,97 sem juros",
     "isNew": false,
     "featured": true,
     "inCollectionsGrid": true,
     "availability": "InStock",
     "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/conjunto-prata-925-grumet-masculino.webp",
-    "imageAlt": "Conjunto Grumet Masculino em prata 925 composto por corrente e pulseira expostos em suporte preto",
-    "width": 598,
-    "height": 747,
+    "image": "src/assets/images/corrente-prata-925-grumet.webp",
+    "imageAlt": "Corrente Grumet em prata 925 com elos achatados polidos sobre fundo off-white",
+    "width": 800,
+    "height": 1000,
     "gallery": [
       {
-        "src": "src/assets/images/conjunto-prata-925-grumet-masculino.webp",
-        "alt": "Corrente e pulseira Grumet em prata 925 sobre expositores escuros",
-        "width": 598,
-        "height": 747
+        "src": "src/assets/images/corrente-prata-925-grumet.webp",
+        "alt": "Corrente Grumet clássica em prata 925 com acabamento espelhado",
+        "width": 800,
+        "height": 1000
       },
       {
-        "src": "src/assets/images/pulseira-prata-925-grumet-8mm.webp",
-        "alt": "Detalhe dos elos polidos estilo Grumet em prata 925",
-        "width": 800,
-        "height": 1001
+        "src": "src/assets/images/pulseira-prata-925-malha-grumet.webp",
+        "alt": "Detalhe dos elos da malha Grumet em prata 925",
+        "width": 799,
+        "height": 1000
       }
     ],
-    "shortDescription": "Corrente e pulseira em malha Grumet de prata 925 com brilho equilibrado e caimento firme.",
-    "description": "O Conjunto Grumet Masculino reúne corrente e pulseira em malha Grumet clássica de prata 925, oferecendo unidade estética e presença sóbria. Os elos achatados refletem a luz de forma limpa e garantem excelente caimento sobre a pele ou sobre camisetas de gola neutra. Ideal para quem busca sofisticação masculina sem excessos.",
+    "shortDescription": "Malha Grumet clássica em prata 925 com elos polidos, caimento firme e presença versátil.",
+    "description": "A Corrente Grumet em prata 925 é um ícone atemporal da joalheria masculina e unissex. Seus elos achatados refletem a luz com sobriedade e oferecem caimento impecável, podendo ser usada sozinha ou combinada com pingentes como a Cruz Lisa.",
     "specs": {
       "Material": "Prata 925 legítima",
-      "Composição": "1 corrente + 1 pulseira malha Grumet",
-      "Acabamento": "Polimento espelhado",
-      "Estilo": "Masculino clássico e contemporâneo",
+      "Malha": "Grumet polida",
+      "Acabamento": "Espelhado",
+      "Estilo": "Masculino / Unissex clássico",
       "Consultoria": "Consulte comprimentos disponíveis via WhatsApp"
     },
-    "seoTitle": "Conjunto Grumet Masculino em Prata 925 | Ellos Pratas",
-    "seoDescription": "Conjunto Grumet Masculino em prata 925 com corrente e pulseira coordenadas. Acabamento polido e entrega de São Paulo para todo o Brasil na Ellos Pratas."
+    "seoTitle": "Corrente Grumet em Prata 925 | Ellos Pratas",
+    "seoDescription": "Corrente Grumet em prata 925 com acabamento polido e design atemporal. Compre na Ellos Pratas com envio de São Paulo para todo o Brasil."
   },
   {
-    "id": "EP-004",
-    "slug": "pulseira-grumet-8mm",
-    "name": "Pulseira Grumet 8mm",
-    "collectionName": "Pulseira Grumet",
-    "category": "pulseiras",
-    "categoryLabel": "Pulseiras",
-    "gender": "masculino",
+    "id": "EP-005",
+    "slug": "colar-coracao-azul-topazio",
+    "name": "Colar Coração Azul Topázio",
+    "collectionName": "Coração Azul",
+    "category": "colares",
+    "categoryLabel": "Colares",
+    "gender": "feminino",
     "occasions": ["presentes", "essenciais"],
-    "price": 279.90,
+    "price": 114.90,
     "previousPrice": null,
-    "installments": "ou 3x de R$ 93,30 sem juros",
+    "installments": "ou 3x de R$ 38,30 sem juros",
     "isNew": false,
     "featured": false,
     "inCollectionsGrid": true,
     "availability": "InStock",
     "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/pulseira-prata-925-grumet-8mm.webp",
-    "imageAlt": "Pulseira masculina Grumet 8mm em prata 925 com fecho gaveta sobre pedra escura",
+    "image": "src/assets/images/colar-prata-925-coracao-azul.webp",
+    "imageAlt": "Colar Coração Azul em prata 925 com pedra coração azul-celeste e contorno de microzircônias",
     "width": 800,
-    "height": 1001,
+    "height": 1000,
     "gallery": [
       {
-        "src": "src/assets/images/pulseira-prata-925-grumet-8mm.webp",
-        "alt": "Pulseira Grumet 8mm em prata 925 evidenciando elos robustos e fecho seguro",
+        "src": "src/assets/images/colar-prata-925-coracao-azul.webp",
+        "alt": "Pingente coração azul topázio cravejado em prata 925",
         "width": 800,
-        "height": 1001
+        "height": 1000
       },
       {
-        "src": "src/assets/images/conjunto-prata-925-grumet-masculino.webp",
-        "alt": "Linha Grumet em prata 925 da Ellos Pratas",
-        "width": 598,
-        "height": 747
+        "src": "src/assets/images/colar-prata-925-coracao-citrino.webp",
+        "alt": "Variação em tom citrino da linha Coração em prata 925",
+        "width": 800,
+        "height": 1000
       }
     ],
-    "shortDescription": "Elos Grumet de 8mm em prata 925 com presença marcante, polimento alto e fecho seguro.",
-    "description": "Projetada para oferecer peso visual equilibrado e conforto no pulso, a Pulseira Grumet 8mm em prata 925 destaca-se pelos elos bem definidos e acabamento polido de alta durabilidade. Uma peça imponente e atemporal para acompanhar o estilo masculino no dia a dia ou em eventos especiais.",
+    "shortDescription": "Pingente coração com zircônia azul-celeste emoldurada por microzircônias em prata 925.",
+    "description": "Delicado e luminoso, o Colar Coração Azul Topázio destaca uma zircônia em lapidação coração de tom azul sereno, contornada por cravação brilhante em prata 925. Uma escolha encantadora para presentear em datas especiais.",
     "specs": {
       "Material": "Prata 925 legítima",
-      "Largura aproximada": "8 mm",
-      "Malha": "Grumet tradicional",
-      "Acabamento": "Alto brilho",
-      "Indicação": "Masculino"
+      "Pedras": "Zircônia coração azul topázio + halo de microzircônias",
+      "Corrente": "Veneziana em prata 925",
+      "Estilo": "Romântico e luminoso",
+      "Indicação": "Feminino · Ideal para presente"
     },
-    "seoTitle": "Pulseira Grumet 8mm Masculina em Prata 925 | Ellos Pratas",
-    "seoDescription": "Pulseira Grumet 8mm em prata 925 com acabamento polido e design marcante. Compre na Ellos Pratas em São Paulo com envio para todo o Brasil."
+    "seoTitle": "Colar Coração Azul Topázio em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Coração Azul Topázio em prata 925 com halo cravejado e corrente veneziana. Compre na Ellos Pratas."
   },
   {
-    "id": "EP-005",
-    "slug": "brinco-arvore-da-vida",
-    "name": "Brinco Árvore da Vida",
-    "collectionName": "Brinco Árvore da Vida",
-    "category": "brincos",
-    "categoryLabel": "Brincos",
+    "id": "EP-006",
+    "slug": "colar-coracao-citrino",
+    "name": "Colar Coração Citrino",
+    "collectionName": "Coração Citrino",
+    "category": "colares",
+    "categoryLabel": "Colares",
+    "gender": "feminino",
+    "occasions": ["presentes"],
+    "price": 114.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 38,30 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": false,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/colar-prata-925-coracao-citrino.webp",
+    "imageAlt": "Colar Coração Citrino em prata 925 com pedra coração âmbar-dourada e halo cravejado",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/colar-prata-925-coracao-citrino.webp",
+        "alt": "Pingente coração citrino com borda cravejada em prata 925",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "src/assets/images/colar-prata-925-coracao-azul.webp",
+        "alt": "Variação em tom azul topázio da linha Coração",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Pingente coração em tom citrino dourado contornado por zircônias cintilantes em prata 925.",
+    "description": "O Colar Coração Citrino traz calor e brilho sutil ao porta-joias. Com zircônia lapidação coração em tonalidade âmbar-dourada envolvida por microzircônias em prata 925, cria um ponto de luz caloroso sobre corrente veneziana fina.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Pedras": "Zircônia coração tom citrino + microzircônias",
+      "Corrente": "Veneziana em prata 925",
+      "Estilo": "Delicado e solar",
+      "Indicação": "Feminino"
+    },
+    "seoTitle": "Colar Coração Citrino em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Coração Citrino em prata 925 com halo de zircônias e corrente veneziana. Disponível na Ellos Pratas."
+  },
+  {
+    "id": "EP-007",
+    "slug": "colar-nossa-senhora-aparecida",
+    "name": "Colar Nossa Senhora Aparecida",
+    "collectionName": "Nossa Senhora",
+    "category": "colares",
+    "categoryLabel": "Colares",
     "gender": "feminino",
     "occasions": ["presentes", "essenciais"],
+    "price": 119.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 39,97 sem juros",
+    "isNew": true,
+    "featured": false,
+    "inCollectionsGrid": true,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/colar-prata-925-nossa-senhora.webp",
+    "imageAlt": "Colar Nossa Senhora Aparecida em prata 925 com manto cravejado em zircônias azul-safira sobre corrente veneziana",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/colar-prata-925-nossa-senhora.webp",
+        "alt": "Pingente Nossa Senhora Aparecida em prata 925 com zircônias azuis e cristal",
+        "width": 800,
+        "height": 1000
+      },
+      {
+        "src": "src/assets/images/colar-prata-925-cruz-lisa.webp",
+        "alt": "Outra joia de fé da coleção em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Pingente Nossa Senhora Aparecida em prata 925 com manto detalhado em zircônias azul-safira.",
+    "description": "Uma joia repleta de devoção e delicadeza. O Colar Nossa Senhora Aparecida é confeccionado em prata 925 com acabamento minucioso na coroa e no manto cravejado por zircônias azul-safira e cristal, acompanhando corrente veneziana polida.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Pedras": "Zircônias azul-safira e cristal",
+      "Corrente": "Veneziana em prata 925",
+      "Acabamento": "Polido com detalhes em alto-relevo",
+      "Indicação": "Feminino · Devoção e presente especial"
+    },
+    "seoTitle": "Colar Nossa Senhora Aparecida em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Nossa Senhora Aparecida em prata 925 com manto cravejado em zircônias azuis. Envio de São Paulo para todo o Brasil."
+  },
+  {
+    "id": "EP-008",
+    "slug": "colar-arvore-da-vida-esmeralda",
+    "name": "Colar Árvore da Vida Esmeralda",
+    "collectionName": "Árvore da Vida",
+    "category": "colares",
+    "categoryLabel": "Colares",
+    "gender": "feminino",
+    "occasions": ["presentes", "essenciais"],
+    "price": 104.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 34,97 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": true,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/colar-prata-925-arvore-da-vida-esmeralda.webp",
+    "imageAlt": "Colar Árvore da Vida em prata 925 com folhas cravejadas em zircônias verdes sobre corrente veneziana",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/colar-prata-925-arvore-da-vida-esmeralda.webp",
+        "alt": "Pingente circular Árvore da Vida com zircônias verdes em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Pingente circular Árvore da Vida em prata 925 com copa iluminada por delicadas zircônias verdes.",
+    "description": "Símbolo de raízes, equilíbrio e vitalidade, o Colar Árvore da Vida Esmeralda traz desenho vazado em prata 925 com folhas realçadas por zircônias verde-esmeralda. Suspenso em corrente veneziana com dupla argola para caimento sempre alinhado.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Pedras": "Microzircônias verde-esmeralda",
+      "Corrente": "Veneziana com fixação dupla",
+      "Estilo": "Simbólico e delicado",
+      "Indicação": "Feminino"
+    },
+    "seoTitle": "Colar Árvore da Vida Esmeralda em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Árvore da Vida em prata 925 com zircônias verdes e corrente veneziana. Disponível na Ellos Pratas."
+  },
+  {
+    "id": "EP-009",
+    "slug": "colar-medalha-cravejada",
+    "name": "Colar Medalha Cravejada",
+    "collectionName": "Medalha Cravejada",
+    "category": "colares",
+    "categoryLabel": "Colares",
+    "gender": "feminino",
+    "occasions": ["essenciais", "presentes"],
+    "price": 109.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 36,63 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": false,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/colar-prata-925-medalha-cravejada.webp",
+    "imageAlt": "Colar Medalha Cravejada em prata 925 com disco circular inteiramente pavê em microzircônias",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/colar-prata-925-medalha-cravejada.webp",
+        "alt": "Medalha redonda cravejada em prata 925 com corrente veneziana",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Disco circular em prata 925 totalmente cravejado em pavê de microzircônias sobre corrente veneziana.",
+    "description": "Com brilho contínuo e design geométrico limpo, o Colar Medalha Cravejada apresenta um disco polido em prata 925 preenchido por microzircônias em cravação pavê. Versátil, ilumina produções casuais e noturnas na medida certa.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Cravação": "Pavê completo em microzircônias cristal",
+      "Corrente": "Veneziana com dupla argola",
+      "Estilo": "Moderno e luminoso",
+      "Indicação": "Feminino"
+    },
+    "seoTitle": "Colar Medalha Cravejada em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Medalha Cravejada pavê em prata 925 com brilho delicado. Compre na Ellos Pratas com entregas para todo o Brasil."
+  },
+  {
+    "id": "EP-010",
+    "slug": "colar-flor-zirconia-cristal",
+    "name": "Colar Flor Zircônia Cristal",
+    "collectionName": "Flor Zircônia",
+    "category": "colares",
+    "categoryLabel": "Colares",
+    "gender": "feminino",
+    "occasions": ["presentes", "essenciais"],
+    "price": 94.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 31,63 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": false,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/colar-prata-925-flor-zirconia-cristal.webp",
+    "imageAlt": "Colar Flor em prata 925 com cinco pétalas vazadas e zircônia cristal central",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/colar-prata-925-flor-zirconia-cristal.webp",
+        "alt": "Pingente flor vazada de cinco pétalas com zircônia central em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Pingente floral de cinco pétalas vazadas em prata 925 com zircônia cristal no centro.",
+    "description": "Leveza e delicadeza traduzidas em prata 925. O Colar Flor Zircônia Cristal combina cinco pétalas vazadas de contorno fluido com uma pedra central lapidação brilhante, criando um ponto de luz feminino e fácil de combinar.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Pedra": "Zircônia cristal central",
+      "Corrente": "Veneziana em prata 925",
+      "Acabamento": "Polido",
+      "Indicação": "Feminino"
+    },
+    "seoTitle": "Colar Flor Zircônia Cristal em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Flor Zircônia Cristal em prata 925 com pétalas vazadas. Joia delicada disponível na Ellos Pratas."
+  },
+  {
+    "id": "EP-011",
+    "slug": "colar-cruz-lisa",
+    "name": "Colar Cruz Lisa",
+    "collectionName": "Cruz Lisa",
+    "category": "colares",
+    "categoryLabel": "Colares",
+    "gender": "unissex",
+    "occasions": ["essenciais", "presentes"],
     "price": 89.90,
     "previousPrice": null,
     "installments": "ou 3x de R$ 29,97 sem juros",
@@ -204,539 +468,462 @@
     "inCollectionsGrid": true,
     "availability": "InStock",
     "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/brinco-prata-925-arvore-da-vida.webp",
-    "imageAlt": "Par de brincos Árvore da Vida vazados em prata 925 na cartela oficial da Ellos Pratas",
-    "width": 392,
-    "height": 491,
-    "gallery": [
-      {
-        "src": "src/assets/images/brinco-prata-925-arvore-da-vida.webp",
-        "alt": "Brinco Árvore da Vida em prata 925 com acabamento vazado delicado",
-        "width": 392,
-        "height": 491
-      }
-    ],
-    "shortDescription": "Brinco circular vazado com símbolo da Árvore da Vida em prata 925: leve, simbólico e versátil.",
-    "description": "O Brinco Árvore da Vida em prata 925 traz um desenho vazado delicado que simboliza raízes, vitalidade e renovação. Leve e confortável para usar do amanhecer à noite, é uma joia coringa para o uso diário e uma opção cheia de significado para presentear quem você ama.",
-    "specs": {
-      "Material": "Prata 925 legítima",
-      "Formato": "Circular vazado Árvore da Vida",
-      "Fecho": "Tarraxa tradicional em prata 925",
-      "Estilo": "Delicado e simbólico",
-      "Indicação": "Feminino · Primeiro ou segundo furo"
-    },
-    "seoTitle": "Brinco Árvore da Vida em Prata 925 | Ellos Pratas",
-    "seoDescription": "Brinco Árvore da Vida em prata 925 com desenho vazado e acabamento polido. Presente delicado disponível na Ellos Pratas."
-  },
-  {
-    "id": "EP-006",
-    "slug": "argola-tubo-media",
-    "name": "Argola Tubo Média",
-    "collectionName": "Argola Tubo",
-    "category": "brincos",
-    "categoryLabel": "Brincos",
-    "gender": "feminino",
-    "occasions": ["essenciais", "presentes"],
-    "price": 129.90,
-    "previousPrice": null,
-    "installments": "ou 3x de R$ 43,30 sem juros",
-    "isNew": false,
-    "featured": false,
-    "inCollectionsGrid": true,
-    "availability": "InStock",
-    "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/argola-prata-925-tubo-media.webp",
-    "imageAlt": "Modelo usando argolas tubo médias e joias minimalistas em prata 925 em composição editorial clara",
-    "width": 640,
-    "height": 800,
-    "gallery": [
-      {
-        "src": "src/assets/images/argola-prata-925-tubo-media.webp",
-        "alt": "Argola Tubo Média em prata 925 usada em composição editorial minimalista",
-        "width": 640,
-        "height": 800
-      },
-      {
-        "src": "src/assets/images/editorial-feminino-joias-prata-925.webp",
-        "alt": "Composição completa com argola tubo e colar rígido em prata 925",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "shortDescription": "Design minimalista em tubo polido de prata 925 que une leveza e presença refinada.",
-    "description": "A Argola Tubo Média é a tradução do essencial bem-feito. Com superfície lisa de brilho espelhado e proporção equilibrada, emoldura o rosto com naturalidade e combina perfeitamente com chokers, correntes e anéis em prata 925.",
-    "specs": {
-      "Material": "Prata 925 legítima",
-      "Design": "Tubo liso de perfil médio",
-      "Acabamento": "Polido espelhado",
-      "Estilo": "Minimalista atemporal",
-      "Indicação": "Feminino"
-    },
-    "seoTitle": "Argola Tubo Média em Prata 925 | Ellos Pratas",
-    "seoDescription": "Argola Tubo Média em prata 925 com design minimalista e brilho polido. Peça essencial da Ellos Pratas com entregas para todo o Brasil."
-  },
-  {
-    "id": "EP-007",
-    "slug": "choker-fita-laminada",
-    "name": "Choker Fita Laminada",
-    "collectionName": "Choker Fita",
-    "category": "chokers",
-    "categoryLabel": "Chokers",
-    "gender": "feminino",
-    "occasions": ["essenciais", "presentes"],
-    "price": 199.90,
-    "previousPrice": null,
-    "installments": "ou 3x de R$ 66,63 sem juros",
-    "isNew": true,
-    "featured": true,
-    "inCollectionsGrid": true,
-    "availability": "InStock",
-    "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/choker-prata-925-fita-laminada.webp",
-    "imageAlt": "Choker Fita Laminada em prata 925 disposta sobre bloco bege com brilho espelhado contínuo",
+    "image": "src/assets/images/colar-prata-925-cruz-lisa.webp",
+    "imageAlt": "Colar Cruz Lisa em prata 925 polida sobre corrente veneziana em fundo claro",
     "width": 800,
     "height": 1000,
     "gallery": [
       {
-        "src": "src/assets/images/choker-prata-925-fita-laminada.webp",
-        "alt": "Choker Fita Laminada em prata 925 com malha plana fluida",
-        "width": 800,
-        "height": 1000
-      },
-      {
-        "src": "src/assets/images/editorial-feminino-joias-prata-925.webp",
-        "alt": "Inspiração de uso editorial com joias lisas em prata 925",
-        "width": 1200,
-        "height": 800
-      }
-    ],
-    "shortDescription": "Malha fita laminada em prata 925 com brilho contínuo que se acomoda suavemente à linha do pescoço.",
-    "description": "Sofisticada e luminosa, a Choker Fita Laminada em prata 925 cria uma linha fluida de luz ao redor do pescoço. Pode ser usada como protagonista em decotes limpos ou como base para camadas com colares mais longos, como o Colar Ponto de Luz ou o Colar Coração Cravejado.",
-    "specs": {
-      "Material": "Prata 925 legítima",
-      "Malha": "Fita laminada flexível",
-      "Acabamento": "Espelhado de alto reflexo",
-      "Cuidados": "Guardar estendida para preservar a curvatura da malha",
-      "Indicação": "Feminino"
-    },
-    "seoTitle": "Choker Fita Laminada em Prata 925 | Ellos Pratas",
-    "seoDescription": "Choker Fita Laminada em prata 925 com caimento espelhado e elegante. Compre na Ellos Pratas com atendimento especializado e envio para todo o Brasil."
-  },
-  {
-    "id": "EP-008",
-    "slug": "colar-coracao-cravejado",
-    "name": "Colar Coração Cravejado",
-    "collectionName": "Colar Coração",
-    "category": "colares",
-    "categoryLabel": "Colares",
-    "gender": "feminino",
-    "occasions": ["presentes", "casamento"],
-    "price": 169.90,
-    "previousPrice": null,
-    "installments": "ou 3x de R$ 56,63 sem juros",
-    "isNew": false,
-    "featured": false,
-    "inCollectionsGrid": true,
-    "availability": "InStock",
-    "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/colar-prata-925-coracao-cravejado.webp",
-    "imageAlt": "Colar Coração Cravejado em prata 925 com zircônias e moldura de esferas sobre veludo grafite",
-    "width": 437,
-    "height": 547,
-    "gallery": [
-      {
-        "src": "src/assets/images/colar-prata-925-coracao-cravejado.webp",
-        "alt": "Detalhe do pingente de coração cravejado com zircônias em prata 925",
-        "width": 437,
-        "height": 547
-      },
-      {
-        "src": "src/assets/images/colar-prata-925-ponto-de-luz.webp",
-        "alt": "Sugestão de combinação com colar delicado em prata 925",
+        "src": "src/assets/images/colar-prata-925-cruz-lisa.webp",
+        "alt": "Pingente cruz minimalista polida em prata 925 com corrente veneziana",
         "width": 800,
         "height": 1000
       }
     ],
-    "shortDescription": "Pingente de coração cravejado em zircônias com moldura de esferas em prata 925 e corrente veneziana.",
-    "description": "O Colar Coração Cravejado celebra o afeto com acabamento minucioso. Emoldurado por delicadas esferas em prata 925 e iluminado por zircônias cuidadosamente cravadas, oferece brilho delicado e acabamento romântico, ideal para presentear em datas especiais.",
+    "shortDescription": "Cruz minimalista de superfície lisa e polida em prata 925 sobre corrente veneziana unissex.",
+    "description": "Clássico indispensável, o Colar Cruz Lisa em prata 925 destaca-se pelo traço limpo, bordas suavizadas e brilho espelhado. Uma peça atemporal e versátil que transita perfeitamente entre produções femininas e masculinas.",
     "specs": {
       "Material": "Prata 925 legítima",
-      "Pedras": "Zircônias cravejadas",
+      "Pingente": "Cruz lisa polida",
       "Corrente": "Veneziana em prata 925",
-      "Estilo": "Romântico e sofisticado",
-      "Indicação": "Feminino · Ideal para presente"
+      "Estilo": "Minimalista atemporal",
+      "Indicação": "Unissex"
     },
-    "seoTitle": "Colar Coração Cravejado em Prata 925 | Ellos Pratas",
-    "seoDescription": "Colar Coração Cravejado em prata 925 com zircônias e corrente veneziana. Presente sofisticado na Ellos Pratas — São Paulo para todo o Brasil."
+    "seoTitle": "Colar Cruz Lisa em Prata 925 | Ellos Pratas",
+    "seoDescription": "Colar Cruz Lisa em prata 925 unissex com acabamento espelhado e corrente veneziana. Compre na Ellos Pratas."
   },
   {
-    "id": "EP-009",
-    "slug": "anel-solitario-zirconia",
-    "name": "Anel Solitário Zircônia",
-    "collectionName": "Anel Solitário",
-    "category": "aneis",
-    "categoryLabel": "Anéis",
-    "gender": "feminino",
-    "occasions": ["presentes", "casamento", "essenciais"],
-    "price": 119.90,
-    "previousPrice": null,
-    "installments": "ou 3x de R$ 39,97 sem juros",
-    "isNew": false,
-    "featured": false,
-    "inCollectionsGrid": true,
-    "availability": "InStock",
-    "availabilityLabel": "Consulte numerações disponíveis",
-    "image": "src/assets/images/anel-prata-925-solitario-zirconia.webp",
-    "imageAlt": "Mulher usando Anel Solitário Zircônia em prata 925 sob luz natural suave",
-    "width": 800,
-    "height": 1000,
-    "gallery": [
-      {
-        "src": "src/assets/images/anel-prata-925-solitario-zirconia.webp",
-        "alt": "Anel Solitário em prata 925 em produção editorial",
-        "width": 800,
-        "height": 1000
-      },
-      {
-        "src": "src/assets/images/par-aliancas-prata-925-classicas.webp",
-        "alt": "Combinação de anel solitário com alianças em prata 925",
-        "width": 800,
-        "height": 1000
-      }
-    ],
-    "shortDescription": "Clássico atemporal em prata 925 com brilho central em zircônia, perfeito sozinho ou junto à aliança.",
-    "description": "O Anel Solitário Zircônia é um clássico indispensável. Seu aro delicado em prata 925 destaca a luminosidade da pedra central com proporção elegante, permitindo usar a peça sozinha ou em composição com alianças de compromisso e casamento.",
-    "specs": {
-      "Material": "Prata 925 legítima",
-      "Pedra": "Zircônia lapidação brilhante",
-      "Acabamento": "Polido",
-      "Numeração": "Consulte tamanhos disponíveis pelo WhatsApp",
-      "Indicação": "Feminino · Compromisso e uso diário"
-    },
-    "seoTitle": "Anel Solitário Zircônia em Prata 925 | Ellos Pratas",
-    "seoDescription": "Anel Solitário Zircônia em prata 925 clássico e delicado. Ideal para presentear ou combinar com alianças. Ellos Pratas — São Paulo para todo o Brasil."
-  },
-  {
-    "id": "EP-010",
-    "slug": "anel-masculino-chapa",
-    "name": "Anel Masculino Chapa",
-    "collectionName": "Anel Masculino",
-    "category": "aneis",
-    "categoryLabel": "Anéis",
-    "gender": "masculino",
-    "occasions": ["presentes", "essenciais"],
-    "price": 159.90,
-    "previousPrice": null,
-    "installments": "ou 3x de R$ 53,30 sem juros",
-    "isNew": false,
-    "featured": false,
-    "inCollectionsGrid": true,
-    "availability": "InStock",
-    "availabilityLabel": "Consulte numerações disponíveis",
-    "image": "src/assets/images/anel-masculino-prata-925-chapa.webp",
-    "imageAlt": "Joalheria masculina em prata 925 de acabamento polido sobre pedra vulcânica escura",
-    "width": 800,
-    "height": 1000,
-    "gallery": [
-      {
-        "src": "src/assets/images/anel-masculino-prata-925-chapa.webp",
-        "alt": "Linha masculina em prata 925 com contraste escuro",
-        "width": 800,
-        "height": 1000
-      },
-      {
-        "src": "src/assets/images/pulseira-prata-925-grumet-8mm.webp",
-        "alt": "Sugestão de composição masculina com pulseira Grumet em prata 925",
-        "width": 800,
-        "height": 1001
-      }
-    ],
-    "shortDescription": "Linha masculina em prata 925 de traço geométrico sóbrio, presença limpa e conforto anatômico.",
-    "description": "Com estética minimalista e estrutura sólida em prata 925, o Anel Masculino Chapa entrega personalidade discreta e elegante. Combina perfeitamente com pulseiras e correntes masculinas da Ellos Pratas, compondo um visual contemporâneo e bem acabado.",
-    "specs": {
-      "Material": "Prata 925 legítima",
-      "Design": "Chapa limpa de perfil reto",
-      "Acabamento": "Polido",
-      "Numeração": "Consulte medidas disponíveis no atendimento",
-      "Indicação": "Masculino"
-    },
-    "seoTitle": "Anel Masculino Chapa em Prata 925 | Ellos Pratas",
-    "seoDescription": "Anel Masculino Chapa em prata 925 com design geométrico e acabamento refinado. Confira na Ellos Pratas com envio de São Paulo para todo o Brasil."
-  },
-  {
-    "id": "EP-011",
-    "slug": "par-de-aliancas-classicas-4mm",
-    "name": "Par de Alianças Clássicas 4mm",
-    "collectionName": "Par de Alianças",
+    "id": "EP-012",
+    "slug": "alianca-prata-925-cravejada-fosca",
+    "name": "Aliança Prata 925 Cravejada Fosca",
+    "collectionName": "Aliança Cravejada",
     "category": "aliancas",
     "categoryLabel": "Alianças",
     "gender": "unissex",
     "occasions": ["casamento", "presentes"],
-    "price": 399.90,
+    "price": 149.90,
     "previousPrice": null,
-    "installments": "ou 3x de R$ 133,30 sem juros",
-    "isNew": false,
+    "installments": "ou 3x de R$ 49,97 sem juros",
+    "isNew": true,
     "featured": false,
     "inCollectionsGrid": true,
     "availability": "InStock",
-    "availabilityLabel": "Disponível sob consulta de numeração",
-    "image": "src/assets/images/par-aliancas-prata-925-classicas.webp",
-    "imageAlt": "Mãos unidas exibindo alianças e anéis em prata 925 com acabamento polido em tons neutros",
+    "availabilityLabel": "Consulte numerações disponíveis",
+    "image": "src/assets/images/alianca-prata-925-cravejada-fosca.webp",
+    "imageAlt": "Aliança em prata 925 com faixa lisa polida, faixa fosca acetinada e fileira lateral cravejada em zircônias",
     "width": 800,
     "height": 1000,
     "gallery": [
       {
-        "src": "src/assets/images/par-aliancas-prata-925-classicas.webp",
-        "alt": "Par de Alianças Clássicas em prata 925 usadas em composição minimalista",
+        "src": "src/assets/images/alianca-prata-925-cravejada-fosca.webp",
+        "alt": "Detalhe das três texturas da Aliança Cravejada Fosca em prata 925",
         "width": 800,
         "height": 1000
       },
       {
-        "src": "src/assets/images/alianca-prata-925-personalizada-gravacao.webp",
-        "alt": "Detalhe de alianças em prata 925 da coleção Diga Ellos",
+        "src": "src/assets/images/alianca-prata-925-personalizada-trabalhada.webp",
+        "alt": "Outra opção de aliança em prata 925 da coleção Diga Ellos",
         "width": 800,
         "height": 1000
       }
     ],
-    "shortDescription": "Par de alianças de 4mm em prata 925 com formato confortável e brilho clássico para celebrar compromissos.",
-    "description": "Criado para simbolizar união com serenidade e bom gosto, o Par de Alianças Clássicas 4mm em prata 925 oferece largura equilibrada, interior confortável e acabamento polido atemporal. Nossa equipe auxilia na confirmação exata dos tamanhos pelo WhatsApp ou em nossas unidades físicas em São Paulo.",
+    "shortDescription": "Aliança em prata 925 que une faixa polida, acabamento fosco diamantado e fileira cravejada em zircônias.",
+    "description": "Criada para celebrar conexões com sofisticação, a Aliança Prata 925 Cravejada Fosca combina três acabamentos em perfeita harmonia: superfície polida espelhada, centro fosco acetinado e lateral inteiramente cravejada em zircônias. Nossa equipe auxilia na escolha exata do aro pelo WhatsApp ou em São Paulo.",
     "specs": {
       "Material": "Prata 925 legítima",
-      "Largura": "4 mm",
-      "Unidades": "Par (2 alianças)",
-      "Acabamento": "Polido clássico",
-      "Atendimento": "Orientação para medida dos aros pelo WhatsApp ou loja física"
+      "Acabamento": "Polido, fosco acetinado e fileira cravejada",
+      "Pedras": "Zircônias cristal em cravação contínua",
+      "Interior": "Conforto anatômico polido",
+      "Atendimento": "Confirmação de numeração via WhatsApp ou lojas físicas"
     },
-    "seoTitle": "Par de Alianças Clássicas 4mm em Prata 925 | Ellos Pratas",
-    "seoDescription": "Par de Alianças Clássicas 4mm em prata 925 na Ellos Pratas. Conforto e design atemporal com atendimento em São Paulo e envio para todo o Brasil."
+    "seoTitle": "Aliança Prata 925 Cravejada Fosca | Ellos Pratas",
+    "seoDescription": "Aliança em prata 925 com acabamento polido, fosco e fileira de zircônias. Atendimento especializado em São Paulo com envio para todo o Brasil."
   },
   {
-    "id": "EP-012",
-    "slug": "aliancas-personalizadas-com-gravacao",
-    "name": "Alianças Personalizadas com Gravação",
+    "id": "EP-013",
+    "slug": "alianca-personalizada-trabalhada",
+    "name": "Aliança Personalizada Trabalhada",
     "collectionName": "Alianças Personalizadas",
     "category": "aliancas-personalizadas",
     "categoryLabel": "Alianças Personalizadas",
     "gender": "unissex",
     "occasions": ["casamento", "presentes"],
-    "price": 549.90,
+    "price": 139.90,
     "previousPrice": null,
-    "installments": "ou 3x de R$ 183,30 sem juros",
+    "installments": "ou 3x de R$ 46,63 sem juros",
     "isNew": false,
     "featured": false,
     "inCollectionsGrid": true,
     "availability": "MadeToOrder",
-    "availabilityLabel": "Feito sob encomenda · Atendimento consultivo",
-    "image": "src/assets/images/alianca-prata-925-personalizada-gravacao.webp",
-    "imageAlt": "Mãos entrelaçadas usando aliança personalizada em prata 925 com gravação de iniciais S e K",
+    "availabilityLabel": "Sob consulta e personalização no atendimento",
+    "image": "src/assets/images/alianca-prata-925-personalizada-trabalhada.webp",
+    "imageAlt": "Aliança trabalhada em prata 925 com bordas diamantadas foscas e friso central lapidado",
     "width": 800,
     "height": 1000,
     "gallery": [
       {
-        "src": "src/assets/images/alianca-prata-925-personalizada-gravacao.webp",
-        "alt": "Aliança personalizada com gravação de iniciais em prata 925",
+        "src": "src/assets/images/alianca-prata-925-personalizada-trabalhada.webp",
+        "alt": "Aliança personalizada com acabamento trabalhado em prata 925",
         "width": 800,
         "height": 1000
       },
       {
-        "src": "src/assets/images/par-aliancas-prata-925-classicas.webp",
-        "alt": "Acabamento editorial de alianças em prata 925",
+        "src": "src/assets/images/alianca-prata-925-cravejada-fosca.webp",
+        "alt": "Modelo complementar da coleção Diga Ellos em prata 925",
         "width": 800,
         "height": 1000
       }
     ],
-    "shortDescription": "Alianças sob medida em prata 925 com gravação de iniciais, nomes ou datas especiais acompanhada por nossa equipe.",
-    "description": "Mais que joias, é sobre conexões. As Alianças Personalizadas com Gravação da Ellos Pratas são produzidas sob medida em prata 925 para eternizar iniciais, datas ou símbolos significativos do casal. Todo o processo — escolha de largura, acabamento, gravação e medidas — é conduzido com atenção dedicada pelo WhatsApp ou presencialmente em São Paulo.",
+    "shortDescription": "Aliança em prata 925 com bordas diamantadas e faixa central trabalhada, pronta para gravação personalizada.",
+    "description": "Mais que joias, é sobre conexões. A Aliança Personalizada Trabalhada em prata 925 combina bordas foscas diamantadas com relevo central lapidado e interior polido anatômico pronto para receber gravação de nomes, iniciais ou datas sob medida com acompanhamento da nossa equipe.",
     "specs": {
       "Material": "Prata 925 legítima",
-      "Personalização": "Iniciais, nomes, datas ou detalhes sob consulta",
-      "Produção": "Sob encomenda com acompanhamento consultivo",
-      "Prazos": "Confirmados conforme personalização no atendimento",
-      "Indicação": "Casamento, noivado e compromisso"
+      "Acabamento": "Fosco diamantado com faixa central lapidada",
+      "Personalização": "Gravação interna sob consulta no atendimento",
+      "Interior": "Polido confortável",
+      "Indicação": "Compromisso, noivado e casamento"
     },
-    "seoTitle": "Alianças Personalizadas com Gravação em Prata 925 | Ellos Pratas",
-    "seoDescription": "Crie suas Alianças Personalizadas em prata 925 com gravação especial na Ellos Pratas em São Paulo. Atendimento consultivo e envio para todo o Brasil."
-  },
-  {
-    "id": "EP-013",
-    "slug": "colar-ponto-de-luz-zirconia",
-    "name": "Colar Ponto de Luz Zircônia",
-    "collectionName": "Ponto de Luz",
-    "category": "colares",
-    "categoryLabel": "Colares",
-    "gender": "feminino",
-    "occasions": ["essenciais", "presentes"],
-    "price": 139.90,
-    "previousPrice": null,
-    "installments": "ou 3x de R$ 46,63 sem juros",
-    "isNew": true,
-    "featured": false,
-    "inCollectionsGrid": false,
-    "availability": "InStock",
-    "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/colar-prata-925-ponto-de-luz.webp",
-    "imageAlt": "Colar Ponto de Luz em prata 925 com zircônia redonda em caixa lisa sobre linho bege",
-    "width": 800,
-    "height": 1000,
-    "gallery": [
-      {
-        "src": "src/assets/images/colar-prata-925-ponto-de-luz.webp",
-        "alt": "Colar Ponto de Luz Zircônia em prata 925 sobre tecido neutro",
-        "width": 800,
-        "height": 1000
-      },
-      {
-        "src": "src/assets/images/hero-ellos-pratas-joias-prata-925.webp",
-        "alt": "Inspiração de uso de colar ponto de luz em prata 925",
-        "width": 1600,
-        "height": 1008
-      }
-    ],
-    "shortDescription": "Corrente veneziana em prata 925 com ponto de luz em zircônia cravada em aro liso minimalista.",
-    "description": "Sutil, luminoso e indispensável. O Colar Ponto de Luz Zircônia em prata 925 traz uma pedra única em caixa lisa sobre corrente veneziana delicada. Transita com naturalidade do dia a dia a produções noturnas e é uma escolha certeira para presentear.",
-    "specs": {
-      "Material": "Prata 925 legítima",
-      "Pedra": "Zircônia redonda em cravação inglesa",
-      "Corrente": "Veneziana delicada",
-      "Estilo": "Minimalista essencial",
-      "Indicação": "Feminino"
-    },
-    "seoTitle": "Colar Ponto de Luz Zircônia em Prata 925 | Ellos Pratas",
-    "seoDescription": "Colar Ponto de Luz Zircônia em prata 925 com corrente veneziana. Joia essencial da Ellos Pratas com entrega de São Paulo para todo o Brasil."
+    "seoTitle": "Aliança Personalizada Trabalhada em Prata 925 | Ellos Pratas",
+    "seoDescription": "Aliança personalizada trabalhada em prata 925 com opção de gravação sob medida na Ellos Pratas em São Paulo."
   },
   {
     "id": "EP-014",
-    "slug": "colar-flor-zirconia-rubi",
-    "name": "Colar Flor Zircônia Rubi",
-    "collectionName": "Colar Flor",
-    "category": "colares",
-    "categoryLabel": "Colares",
+    "slug": "anel-flor-quatro-pontas-cravejado",
+    "name": "Anel Flor Quatro Pontas",
+    "collectionName": "Anel Flor",
+    "category": "aneis",
+    "categoryLabel": "Anéis",
     "gender": "feminino",
-    "occasions": ["presentes"],
-    "price": 179.90,
+    "occasions": ["presentes", "essenciais"],
+    "price": 84.90,
     "previousPrice": null,
-    "installments": "ou 3x de R$ 59,97 sem juros",
-    "isNew": false,
+    "installments": "ou 3x de R$ 28,30 sem juros",
+    "isNew": true,
     "featured": false,
-    "inCollectionsGrid": false,
+    "inCollectionsGrid": true,
     "availability": "InStock",
-    "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/colar-prata-925-flor-zirconia.webp",
-    "imageAlt": "Colar Flor em prata 925 com pétalas vazadas cravejadas e zircônia central tom rubi sobre veludo cinza",
-    "width": 416,
-    "height": 520,
-    "gallery": [
-      {
-        "src": "src/assets/images/colar-prata-925-flor-zirconia.webp",
-        "alt": "Pingente flor vazada em prata 925 com zircônia central rubi",
-        "width": 416,
-        "height": 520
-      }
-    ],
-    "shortDescription": "Pingente floral vazado em prata 925 com pétalas cravejadas e toque delicado de cor no centro.",
-    "description": "O Colar Flor Zircônia Rubi combina feminilidade delicada e brilho refinado. Suas pétalas vazadas em prata 925 recebem microzircônias que convergem para uma pedra central em tom rubi, suspensas em corrente veneziana clássica.",
-    "specs": {
-      "Material": "Prata 925 legítima",
-      "Detalhes": "Pétalas vazadas com zircônias e centro tom rubi",
-      "Corrente": "Veneziana em prata 925",
-      "Estilo": "Romântico delicado",
-      "Indicação": "Feminino"
-    },
-    "seoTitle": "Colar Flor Zircônia Rubi em Prata 925 | Ellos Pratas",
-    "seoDescription": "Colar Flor Zircônia Rubi em prata 925 com pétalas vazadas cravejadas. Joia feminina disponível na Ellos Pratas."
-  },
-  {
-    "id": "EP-015",
-    "slug": "colar-elo-minimalista",
-    "name": "Colar Elo Minimalista",
-    "collectionName": "Elo Minimalista",
-    "category": "colares",
-    "categoryLabel": "Colares",
-    "gender": "feminino",
-    "occasions": ["essenciais", "presentes"],
-    "price": 149.90,
-    "previousPrice": null,
-    "installments": "ou 3x de R$ 49,97 sem juros",
-    "isNew": false,
-    "featured": false,
-    "inCollectionsGrid": false,
-    "availability": "InStock",
-    "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/colar-prata-925-elo-minimalista.webp",
-    "imageAlt": "Colar Elo Minimalista em prata 925 com pingente circular liso sob feixes de luz natural",
+    "availabilityLabel": "Consulte numerações disponíveis",
+    "image": "src/assets/images/anel-prata-925-flor-cravejado.webp",
+    "imageAlt": "Anel delicado em prata 925 com flor vazada de quatro pontas cravejada em microzircônias e pedra central",
     "width": 800,
     "height": 1000,
     "gallery": [
       {
-        "src": "src/assets/images/colar-prata-925-elo-minimalista.webp",
-        "alt": "Colar Elo Minimalista em prata 925 com pingente geométrico circular",
+        "src": "src/assets/images/anel-prata-925-flor-cravejado.webp",
+        "alt": "Anel Flor Quatro Pontas cravejado em prata 925",
         "width": 800,
         "height": 1000
-      },
-      {
-        "src": "src/assets/images/colar-prata-925-circulo-torcido.webp",
-        "alt": "Variação editorial de colar circular em prata 925",
-        "width": 480,
-        "height": 600
       }
     ],
-    "shortDescription": "Pingente circular liso em prata 925 que simboliza continuidade e conexão em forma pura.",
-    "description": "Inspirado pela própria essência da Ellos Pratas, o Colar Elo Minimalista apresenta um aro polido de proporção harmônica suspenso em corrente delicada de prata 925. Uma joia limpa, moderna e fácil de combinar com qualquer produção.",
+    "shortDescription": "Aro fino em prata 925 com desenho floral vazado de quatro pontas cravejado em microzircônias.",
+    "description": "Delicado e arquitetônico, o Anel Flor Quatro Pontas em prata 925 destaca um motivo floral vazado com contorno cravejado em microzircônias e pedra central brilhante. Leve no dedo, fica perfeito sozinho ou combinado com aparadores.",
     "specs": {
       "Material": "Prata 925 legítima",
-      "Pingente": "Elo circular polido",
-      "Acabamento": "Espelhado",
-      "Estilo": "Editorial minimalista",
-      "Indicação": "Feminino · Uso diário"
+      "Pedras": "Zircônia central + microzircônias no contorno",
+      "Aro": "Fino polido",
+      "Numeração": "Consulte tamanhos disponíveis pelo WhatsApp",
+      "Indicação": "Feminino"
     },
-    "seoTitle": "Colar Elo Minimalista em Prata 925 | Ellos Pratas",
-    "seoDescription": "Colar Elo Minimalista em prata 925 com design geométrico limpo e atemporal. Compre na Ellos Pratas com envio de São Paulo para todo o Brasil."
+    "seoTitle": "Anel Flor Quatro Pontas em Prata 925 | Ellos Pratas",
+    "seoDescription": "Anel Flor Quatro Pontas cravejado em prata 925. Joia delicada disponível na Ellos Pratas com envio para todo o Brasil."
+  },
+  {
+    "id": "EP-015",
+    "slug": "brinco-gota-dupla-diamantada",
+    "name": "Brinco Gota Dupla Diamantada",
+    "collectionName": "Brinco Gota",
+    "category": "brincos",
+    "categoryLabel": "Brincos",
+    "gender": "feminino",
+    "occasions": ["presentes", "essenciais"],
+    "price": 69.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 23,30 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": true,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/brinco-prata-925-gota-dupla-diamantada.webp",
+    "imageAlt": "Par de brincos Gota Dupla em prata 925 com textura raiada diamantada e borda perlada",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/brinco-prata-925-gota-dupla-diamantada.webp",
+        "alt": "Brinco Gota Dupla articulado com lapidação raiada em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Brinco articulado de duas gotas em prata 925 com centro raiado diamantado e contorno perlado.",
+    "description": "O Brinco Gota Dupla Diamantada reflete a luz a cada movimento. Confeccionado em prata 925 com lapidação raiada de alto brilho e moldura de microesferas, entrega elegância luminosa sem abrir mão da leveza.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Design": "Gota dupla articulada",
+      "Acabamento": "Diamantado raiado com borda perlada",
+      "Fecho": "Pino com tarraxa em prata 925",
+      "Indicação": "Feminino"
+    },
+    "seoTitle": "Brinco Gota Dupla Diamantada em Prata 925 | Ellos Pratas",
+    "seoDescription": "Brinco Gota Dupla Diamantada em prata 925 com movimento leve e brilho refinado. Compre na Ellos Pratas."
   },
   {
     "id": "EP-016",
-    "slug": "pulseira-elo-portugues-masculina",
-    "name": "Pulseira Elo Masculina",
-    "collectionName": "Elo Masculino",
+    "slug": "brinco-quadrado-cravejado",
+    "name": "Brinco Quadrado Cravejado",
+    "collectionName": "Brinco Quadrado",
+    "category": "brincos",
+    "categoryLabel": "Brincos",
+    "gender": "unissex",
+    "occasions": ["essenciais", "presentes"],
+    "price": 49.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 16,63 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": false,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/brinco-prata-925-quadrado-cravejado.webp",
+    "imageAlt": "Par de brincos quadrados em prata 925 com microzircônias cravejadas e borda lisa",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/brinco-prata-925-quadrado-cravejado.webp",
+        "alt": "Brinco quadrado pavê em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Brinco ponto geométrico quadrado em prata 925 com centro cravejado em microzircônias.",
+    "description": "Limpo, brilhante e versátil, o Brinco Quadrado Cravejado em prata 925 traz moldura polida preenchida por microzircônias cintilantes. Ideal para uso diário no primeiro ou segundo furo, atendendo estilos femininos e masculinos.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Pedras": "Microzircônias cristal cravejadas",
+      "Formato": "Quadrado clássico",
+      "Fecho": "Pino com tarraxa em prata 925",
+      "Indicação": "Unissex · Primeiro ou segundo furo"
+    },
+    "seoTitle": "Brinco Quadrado Cravejado em Prata 925 | Ellos Pratas",
+    "seoDescription": "Brinco Quadrado Cravejado em prata 925 unissex com brilho discreto. Disponível na Ellos Pratas."
+  },
+  {
+    "id": "EP-017",
+    "slug": "brinco-estrela-vazada",
+    "name": "Brinco Estrela Vazada",
+    "collectionName": "Brinco Estrela",
+    "category": "brincos",
+    "categoryLabel": "Brincos",
+    "gender": "feminino",
+    "occasions": ["essenciais", "presentes"],
+    "price": 42.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 14,30 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": false,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/brinco-prata-925-estrela-vazada.webp",
+    "imageAlt": "Par de brincos estrela geométrica vazada em prata 925 sobre fundo neutro",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/brinco-prata-925-estrela-vazada.webp",
+        "alt": "Brinco Estrela Vazada geométrica em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Brinco estrela em prata 925 com trama geométrica vazada leve e contemporânea.",
+    "description": "O Brinco Estrela Vazada traz uma leitura moderna do símbolo estelar em prata 925, com recortes geométricos triangulares que garantem leveza e brilho sutil para iluminar o rosto no dia a dia.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Design": "Estrela com trama geométrica vazada",
+      "Acabamento": "Polido",
+      "Fecho": "Pino com tarraxa em prata 925",
+      "Indicação": "Feminino"
+    },
+    "seoTitle": "Brinco Estrela Vazada em Prata 925 | Ellos Pratas",
+    "seoDescription": "Brinco Estrela Vazada em prata 925 leve e delicado. Compre na Ellos Pratas com envio de São Paulo para todo o Brasil."
+  },
+  {
+    "id": "EP-018",
+    "slug": "brinco-girassol-prata-925",
+    "name": "Brinco Girassol Prata 925",
+    "collectionName": "Brinco Girassol",
+    "category": "brincos",
+    "categoryLabel": "Brincos",
+    "gender": "feminino",
+    "occasions": ["presentes", "essenciais"],
+    "price": 38.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 12,97 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": false,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/brinco-prata-925-girassol.webp",
+    "imageAlt": "Par de brincos girassol em prata 925 com miolo texturizado e detalhes envelhecidos nas pétalas",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/brinco-prata-925-girassol.webp",
+        "alt": "Brinco Girassol em prata 925 estilo bali",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Brinco girassol em prata 925 com pétalas em relevo e contraste suave envelhecido.",
+    "description": "Inspirado pela energia solar, o Brinco Girassol em prata 925 combina miolo pontilhado e pétalas com leve acabamento oxidado para realçar cada contorno. Confortável e cheio de charme para o uso cotidiano.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Acabamento": "Polido com detalhes envelhecidos",
+      "Formato": "Girassol em relevo",
+      "Fecho": "Pino com tarraxa em prata 925",
+      "Indicação": "Feminino"
+    },
+    "seoTitle": "Brinco Girassol em Prata 925 | Ellos Pratas",
+    "seoDescription": "Brinco Girassol em prata 925 com detalhes em relevo e acabamento delicado. Disponível na Ellos Pratas."
+  },
+  {
+    "id": "EP-019",
+    "slug": "brinco-borboleta-perolada",
+    "name": "Brinco Borboleta Perolada",
+    "collectionName": "Brinco Borboleta",
+    "category": "brincos",
+    "categoryLabel": "Brincos",
+    "gender": "feminino",
+    "occasions": ["presentes", "essenciais"],
+    "price": 32.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 10,97 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": false,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/brinco-prata-925-borboleta-perolada.webp",
+    "imageAlt": "Par de brincos borboleta vazada em prata 925 com contorno trabalhado em pequenas esferas",
+    "width": 800,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/brinco-prata-925-borboleta-perolada.webp",
+        "alt": "Brinco Borboleta delicada com borda perlada em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Brinco borboleta vazada em prata 925 com contorno delicadamente trabalhado em microesferas.",
+    "description": "Sutil e encantador, o Brinco Borboleta Perolada em prata 925 apresenta asas vazadas com acabamento em bolinhas e ponto polido central. Superleve, é excelente para o primeiro ou segundo furo e também como lembrança afetiva.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Design": "Borboleta vazada com borda perlada",
+      "Acabamento": "Polido",
+      "Fecho": "Pino com tarraxa em prata 925",
+      "Indicação": "Feminino · Primeiro ou segundo furo"
+    },
+    "seoTitle": "Brinco Borboleta Perolada em Prata 925 | Ellos Pratas",
+    "seoDescription": "Brinco Borboleta Perolada em prata 925 delicado e leve. Compre na Ellos Pratas de São Paulo para todo o Brasil."
+  },
+  {
+    "id": "EP-020",
+    "slug": "pulseira-malha-grumet",
+    "name": "Pulseira Malha Grumet",
+    "collectionName": "Pulseira Grumet",
     "category": "pulseiras",
     "categoryLabel": "Pulseiras",
     "gender": "masculino",
     "occasions": ["essenciais", "presentes"],
-    "price": 239.90,
+    "price": 98.90,
     "previousPrice": null,
-    "installments": "ou 3x de R$ 79,97 sem juros",
+    "installments": "ou 3x de R$ 32,97 sem juros",
+    "isNew": false,
+    "featured": false,
+    "inCollectionsGrid": true,
+    "availability": "InStock",
+    "availabilityLabel": "Disponível sob consulta no atendimento",
+    "image": "src/assets/images/pulseira-prata-925-malha-grumet.webp",
+    "imageAlt": "Detalhe dos elos polidos da Pulseira Malha Grumet em prata 925 sobre fundo claro",
+    "width": 799,
+    "height": 1000,
+    "gallery": [
+      {
+        "src": "src/assets/images/pulseira-prata-925-malha-grumet.webp",
+        "alt": "Pulseira em malha Grumet de prata 925",
+        "width": 799,
+        "height": 1000
+      },
+      {
+        "src": "src/assets/images/corrente-prata-925-grumet.webp",
+        "alt": "Sugestão de conjunto com a Corrente Grumet em prata 925",
+        "width": 800,
+        "height": 1000
+      }
+    ],
+    "shortDescription": "Pulseira de elos Grumet polidos em prata 925 com caimento confortável e brilho limpo.",
+    "description": "A Pulseira Malha Grumet em prata 925 acompanha o visual masculino e unissex com discrição e elegância. Seus elos achatados garantem conforto no pulso e combinam em harmonia com a Corrente Grumet da Ellos Pratas.",
+    "specs": {
+      "Material": "Prata 925 legítima",
+      "Malha": "Grumet polida",
+      "Acabamento": "Espelhado",
+      "Estilo": "Masculino / Unissex",
+      "Consultoria": "Consulte medidas disponíveis no WhatsApp"
+    },
+    "seoTitle": "Pulseira Malha Grumet em Prata 925 | Ellos Pratas",
+    "seoDescription": "Pulseira Malha Grumet em prata 925 com elos polidos. Disponível na Ellos Pratas com envio para todo o Brasil."
+  },
+  {
+    "id": "EP-021",
+    "slug": "choker-malha-grumet",
+    "name": "Choker Malha Grumet",
+    "collectionName": "Choker Grumet",
+    "category": "chokers",
+    "categoryLabel": "Chokers",
+    "gender": "feminino",
+    "occasions": ["essenciais", "presentes"],
+    "price": 92.90,
+    "previousPrice": null,
+    "installments": "ou 3x de R$ 30,97 sem juros",
     "isNew": false,
     "featured": false,
     "inCollectionsGrid": false,
     "availability": "InStock",
     "availabilityLabel": "Disponível sob consulta no atendimento",
-    "image": "src/assets/images/pulseira-prata-925-elo-portugues-masculina.webp",
-    "imageAlt": "Pulseira masculina de elos arredondados em prata 925 com fecho lagosta sobre pedra escura",
+    "image": "src/assets/images/choker-prata-925-malha-grumet.webp",
+    "imageAlt": "Choker Malha Grumet em prata 925 com elos polidos e caimento junto ao pescoço",
     "width": 800,
     "height": 1000,
     "gallery": [
       {
-        "src": "src/assets/images/pulseira-prata-925-elo-portugues-masculina.webp",
-        "alt": "Pulseira Elo Masculina em prata 925 com fecho lagosta",
+        "src": "src/assets/images/choker-prata-925-malha-grumet.webp",
+        "alt": "Choker de elos Grumet em prata 925",
         "width": 800,
         "height": 1000
       },
       {
-        "src": "src/assets/images/anel-masculino-prata-925-chapa.webp",
-        "alt": "Linha masculina em prata 925 da Ellos Pratas",
+        "src": "src/assets/images/corrente-prata-925-grumet.webp",
+        "alt": "Composição de malha Grumet em prata 925",
         "width": 800,
         "height": 1000
       }
     ],
-    "shortDescription": "Elos arredondados articulados em prata 925 com fecho lagosta reforçado e visual contemporâneo.",
-    "description": "A Pulseira Elo Masculina oferece uma leitura refinada da joalheria masculina em prata 925. Seus elos uniformes proporcionam movimento natural e brilho discreto, combinando facilmente com relógios ou outras pulseiras da linha masculina.",
+    "shortDescription": "Choker em malha Grumet polida de prata 925 para usar sozinha ou como base de mix de colares.",
+    "description": "Versátil e moderna, a Choker Malha Grumet em prata 925 acomoda-se rente ao pescoço refletindo a luz com elegância. Excelente base para combinar com colares de pingente como o Trevo Madrepérola ou a Gota Cravejada.",
     "specs": {
       "Material": "Prata 925 legítima",
-      "Fecho": "Lagosta reforçado",
-      "Acabamento": "Polido",
-      "Estilo": "Masculino contemporâneo",
-      "Indicação": "Masculino · Uso diário"
+      "Malha": "Grumet plana polida",
+      "Acabamento": "Espelhado",
+      "Estilo": "Minimalista · Ideal para camadas",
+      "Indicação": "Feminino"
     },
-    "seoTitle": "Pulseira Elo Masculina em Prata 925 | Ellos Pratas",
-    "seoDescription": "Pulseira Elo Masculina em prata 925 com fecho lagosta e acabamento polido. Ellos Pratas — de São Paulo para todo o Brasil."
+    "seoTitle": "Choker Malha Grumet em Prata 925 | Ellos Pratas",
+    "seoDescription": "Choker Malha Grumet em prata 925 para uso solo ou mix de colares. Compre na Ellos Pratas."
   }
 ]

@@ -2,18 +2,18 @@ export function renderOccasionsSection(root = "./") {
   const blocks = [
     {
       href: `${root}public/pages/catalogo.html?ocasiao=presentes`,
-      img: `${root}src/assets/images/colar-prata-925-coracao-cravejado.webp`,
-      alt: "Colar Coração Cravejado em prata 925 ideal para presentear",
-      width: 437,
-      height: 547,
+      img: `${root}src/assets/images/colar-prata-925-coracao-azul.webp`,
+      alt: "Colar Coração Azul Topázio em prata 925 ideal para presentear",
+      width: 800,
+      height: 1000,
       title: "Presentes",
       desc: "Joias para celebrar quem você ama.",
       cta: "Ver presentes"
     },
     {
       href: `${root}public/aliancas/index.html`,
-      img: `${root}src/assets/images/alianca-prata-925-personalizada-gravacao.webp`,
-      alt: "Alianças personalizadas em prata 925 da linha Diga Ellos",
+      img: `${root}src/assets/images/alianca-prata-925-cravejada-fosca.webp`,
+      alt: "Aliança cravejada em prata 925 da linha Diga Ellos",
       width: 800,
       height: 1000,
       title: "Diga Ellos",
@@ -22,10 +22,10 @@ export function renderOccasionsSection(root = "./") {
     },
     {
       href: `${root}public/pages/catalogo.html?ocasiao=essenciais`,
-      img: `${root}src/assets/images/colar-prata-925-circulo-torcido.webp`,
-      alt: "Colar minimalista em prata 925 da seleção Joias Essenciais",
-      width: 480,
-      height: 600,
+      img: `${root}src/assets/images/colar-prata-925-trevo-madreperola.webp`,
+      alt: "Colar Trevo Madrepérola em prata 925 da seleção Joias Essenciais",
+      width: 800,
+      height: 1000,
       title: "Joias essenciais",
       desc: "Peças versáteis para todos os dias.",
       cta: "Ver essenciais"
