@@ -58,7 +58,7 @@ ${
     : ""
 }
   <!-- Compiled Tailwind CSS -->
-  <link rel="stylesheet" href="${root}public/styles/main.css">
+  <link rel="stylesheet" href="${root}public/styles/main.css?v=20261217">
 
   <!-- Structured Data (JSON-LD) -->
 ${renderJsonLd(schemas)}
