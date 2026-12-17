@@ -7,13 +7,6 @@ export function renderSiteHeader(siteConfig, root = "./") {
     Pular para o conteúdo principal
   </a>
 
-  <!-- Barra Promocional -->
-  <div class="bg-preto text-branco text-center py-2 px-4">
-    <p data-promo-text class="text-[11px] tracking-[0.06em] font-normal text-branco/95">
-      Frete grátis acima de R$ 299 · 5% OFF no Pix
-    </p>
-  </div>
-
   <!-- Cabeçalho Principal -->
   <header id="site-header" class="sticky top-0 z-40 bg-offwhite/95 backdrop-blur-sm border-b border-areia transition-colors duration-200">
     <div class="container-editorial">

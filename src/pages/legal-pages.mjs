@@ -80,7 +80,7 @@ export function buildLegalPages({ siteConfig }) {
         heading: "1. Informações de entrega",
         paragraphs: [
           "A Ellos Pratas realiza envios a partir de São Paulo (SP) para todo o Brasil. O prazo estimado de postagem, a transportadora disponível e o valor do frete são informados com clareza pela nossa equipe durante o atendimento pelo WhatsApp oficial, conforme o CEP de destino.",
-          "Condições promocionais de frete — como faixas de frete grátis exibidas na barra superior — podem ser atualizadas periodicamente e são sempre confirmadas antes da conclusão do pedido."
+          "Condições promocionais de frete são confirmadas diretamente pela nossa equipe antes da conclusão do pedido."
         ]
       },
       {

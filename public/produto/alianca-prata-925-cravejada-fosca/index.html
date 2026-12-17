@@ -36,7 +36,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <!-- Compiled Tailwind CSS -->
-  <link rel="stylesheet" href="../../../public/styles/main.css?v=20261217">
+  <link rel="stylesheet" href="../../../public/styles/main.css?v=20261217b">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -117,13 +117,6 @@
   <a href="#conteudo-principal" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-preto focus:text-branco focus:px-4 focus:py-2 focus:text-xs">
     Pular para o conteúdo principal
   </a>
-
-  <!-- Barra Promocional -->
-  <div class="bg-preto text-branco text-center py-2 px-4">
-    <p data-promo-text class="text-[11px] tracking-[0.06em] font-normal text-branco/95">
-      Frete grátis acima de R$ 299 · 5% OFF no Pix
-    </p>
-  </div>
 
   <!-- Cabeçalho Principal -->
   <header id="site-header" class="sticky top-0 z-40 bg-offwhite/95 backdrop-blur-sm border-b border-areia transition-colors duration-200">
@@ -536,7 +529,7 @@
                   <span>Posso retirar ou conhecer as peças pessoalmente em São Paulo?</span>
                   <span class="faq-icon text-cinza transition-transform duration-200" aria-hidden="true">+</span>
                 </summary>
-                <p class="mt-2.5 text-xs text-cinza leading-relaxed">Sim. Temos duas lojas físicas em São Paulo (Estrada do Lageado Velho, 1013 e Av. Damas Entre Verdes, 86). Consulte a disponibilidade da peça na unidade desejada antes da visita.</p>
+                <p class="mt-2.5 text-xs text-cinza leading-relaxed">Sim. Temos duas lojas físicas em São Paulo: no Supermercado Rossi em Guaianases (Estr. do Lageado Velho, 1013 — CEP 08451-000) e dentro do Mercado Higas (Av. Damas Entre Verdes, 86). Consulte a disponibilidade da peça na unidade desejada antes da visita.</p>
               </details>
             </div>
           </section>
@@ -657,17 +650,27 @@
           </h2>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-cinza leading-relaxed">
             
-            <div>
-              <p class="text-preto font-medium">Loja 1</p>
-              <p>Estrada do Lageado Velho, 1013</p>
-              <p>São Paulo · SP</p>
-              <p class="text-[11px] italic mt-1">Bairro, CEP e horário: a confirmar</p>
+            <div class="space-y-0.5">
+              <p class="text-preto font-medium">Loja 1 · Supermercado Rossi</p>
+              <p>Estr. do Lageado Velho, 1013</p>
+              <p>Guaianases, São Paulo · SP · CEP 08451-000</p>
+              <p class="text-[11px] text-preto/80">Dentro do Supermercado Rossi</p>
+              <p class="text-[11px] text-cinza">Segunda a domingo, das 9h30 às 21h30</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ellos+Pratas+Supermercado+Rossi+Estrada+do+Lageado+Velho+1013+Guaianases+Sao+Paulo+SP+08451-000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] uppercase tracking-[0.12em] text-preto border-b border-preto/40 hover:border-preto pt-1 transition-colors">
+                <span>Google Maps</span>
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>
-            <div>
-              <p class="text-preto font-medium">Loja 2</p>
+            <div class="space-y-0.5">
+              <p class="text-preto font-medium">Loja 2 · Mercado Higas</p>
               <p>Av. Damas Entre Verdes, 86</p>
               <p>São Paulo · SP</p>
-              <p class="text-[11px] italic mt-1">Bairro, CEP e horário: a confirmar</p>
+              <p class="text-[11px] text-preto/80">Dentro do Mercado Higas</p>
+              <p class="text-[11px] text-cinza">Terça a domingo, das 11h às 20h</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Mercado+Higas+Av+Damas+Entre+Verdes+86+Sao+Paulo+SP" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] uppercase tracking-[0.12em] text-preto border-b border-preto/40 hover:border-preto pt-1 transition-colors">
+                <span>Google Maps</span>
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
           <a href="../../../public/pages/lojas.html" class="inline-block text-[11px] uppercase tracking-editorial text-preto border-b border-preto/50 pb-0.5 hover:border-preto transition-colors">

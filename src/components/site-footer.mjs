@@ -44,11 +44,16 @@ export function renderSiteFooter(siteConfig, root = "./") {
             ${siteConfig.stores
               .map(
                 (store) => `
-            <div>
+            <div class="space-y-0.5">
               <p class="text-preto font-medium">${store.shortLabel}</p>
               <p>${store.streetAddress}</p>
-              <p>${store.city} · ${store.state}</p>
-              <p class="text-[11px] italic mt-1">Bairro, CEP e horário: a confirmar</p>
+              <p>${store.neighborhood ? `${store.neighborhood}, ` : ""}${store.city} · ${store.state}${store.postalCode ? ` · CEP ${store.postalCode}` : ""}</p>
+              <p class="text-[11px] text-preto/80">${store.reference}</p>
+              ${store.hours ? `<p class="text-[11px] text-cinza">${store.hours}</p>` : ""}
+              <a href="${store.mapsUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[10px] uppercase tracking-[0.12em] text-preto border-b border-preto/40 hover:border-preto pt-1 transition-colors">
+                <span>Google Maps</span>
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>`
               )
               .join("")}

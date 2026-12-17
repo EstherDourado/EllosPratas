@@ -3,7 +3,7 @@
   "slogan": "Joias que te fazem brilhar.",
   "positioning": "De São Paulo para todo o Brasil.",
   "siteUrl": "https://ellospratas.com.br",
-  "lastModified": "2026-11-29",
+  "lastModified": "2026-12-17",
   "channels": {
     "whatsappNumber": "5511920581143",
     "whatsappCatalogUrl": "https://wa.me/c/5511920581143",
@@ -20,17 +20,28 @@
       "id": "loja-1",
       "unitNumber": "01",
       "name": "Ellos Pratas — Loja 1",
-      "shortLabel": "Loja 1",
-      "streetAddress": "Estrada do Lageado Velho, 1013",
+      "shortLabel": "Loja 1 · Supermercado Rossi",
+      "reference": "Dentro do Supermercado Rossi",
+      "streetAddress": "Estr. do Lageado Velho, 1013",
+      "neighborhood": "Guaianases",
       "city": "São Paulo",
       "state": "SP",
+      "postalCode": "08451-000",
       "country": "BR",
-      "neighborhood": null,
-      "postalCode": null,
       "phone": null,
-      "hours": null,
+      "hours": "Segunda a domingo, das 9h30 às 21h30",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "09:30",
+          "closes": "21:30"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ellos+Pratas+Supermercado+Rossi+Estrada+do+Lageado+Velho+1013+Guaianases+Sao+Paulo+SP+08451-000",
+      "mapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.951421785228!2d-46.4026466237128!3d-23.534249560598568!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce6522b434b143%3A0x59b6f844d083da73!2sEllos%20Pratas!5e0!3m2!1spt-BR!2sbr!4v1797548490651!5m2!1spt-BR!2sbr",
       "image": "src/assets/images/hero-ellos-pratas-joias-prata-925.webp",
-      "imageAlt": "Atendimento editorial Ellos Pratas — Unidade Estrada do Lageado Velho",
+      "imageAlt": "Atendimento editorial Ellos Pratas — Unidade 1 no Supermercado Rossi em Guaianases",
       "imageWidth": 1600,
       "imageHeight": 1008
     },
@@ -38,17 +49,28 @@
       "id": "loja-2",
       "unitNumber": "02",
       "name": "Ellos Pratas — Loja 2",
-      "shortLabel": "Loja 2",
+      "shortLabel": "Loja 2 · Mercado Higas",
+      "reference": "Dentro do Mercado Higas",
       "streetAddress": "Av. Damas Entre Verdes, 86",
+      "neighborhood": null,
       "city": "São Paulo",
       "state": "SP",
-      "country": "BR",
-      "neighborhood": null,
       "postalCode": null,
+      "country": "BR",
       "phone": null,
-      "hours": null,
+      "hours": "Terça a domingo, das 11h às 20h",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "11:00",
+          "closes": "20:00"
+        }
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mercado+Higas+Av+Damas+Entre+Verdes+86+Sao+Paulo+SP",
+      "mapsEmbedUrl": null,
       "image": "src/assets/images/alianca-prata-925-cravejada-fosca.webp",
-      "imageAlt": "Joias e alianças em prata 925 — Unidade Av. Damas Entre Verdes",
+      "imageAlt": "Joias e alianças em prata 925 — Unidade 2 no Mercado Higas",
       "imageWidth": 800,
       "imageHeight": 1000
     }

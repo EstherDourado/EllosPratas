@@ -31,21 +31,31 @@ export function getOrganizationSchema(siteConfig) {
 }
 
 export function getStoreSchemas(siteConfig) {
-  return siteConfig.stores.map((store) => ({
-    "@context": "https://schema.org",
-    "@type": "JewelryStore",
-    name: store.name,
-    image: `${siteConfig.siteUrl}/src/assets/images/logo-ellos-pratas.webp`,
-    url: `${siteConfig.siteUrl}/public/pages/lojas.html#${store.id}`,
-    sameAs: [siteConfig.channels.instagramUrl, siteConfig.channels.whatsappCatalogUrl],
-    address: {
+  return siteConfig.stores.map((store) => {
+    const address = {
       "@type": "PostalAddress",
-      streetAddress: store.streetAddress,
-      addressLocality: store.city,
+      streetAddress: `${store.streetAddress}${store.reference ? ` (${store.reference})` : ""}`,
+      addressLocality: store.neighborhood ? `${store.neighborhood}, ${store.city}` : store.city,
       addressRegion: store.state,
       addressCountry: store.country
+    };
+    if (store.postalCode) address.postalCode = store.postalCode;
+
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "JewelryStore",
+      name: `${store.name} (${store.reference})`,
+      image: `${siteConfig.siteUrl}/src/assets/images/logo-ellos-pratas.webp`,
+      url: `${siteConfig.siteUrl}/public/pages/lojas.html#${store.id}`,
+      hasMap: store.mapsUrl,
+      sameAs: [siteConfig.channels.instagramUrl, siteConfig.channels.whatsappCatalogUrl],
+      address
+    };
+    if (store.openingHoursSpecification?.length) {
+      schema.openingHoursSpecification = store.openingHoursSpecification;
     }
-  }));
+    return schema;
+  });
 }
 
 export function getBreadcrumbSchema(siteConfig, items) {
@@ -143,7 +153,7 @@ ${products
 ${stores
   .map(
     (s) =>
-      `- **${s.shortLabel}**: ${s.streetAddress} — ${s.city}, ${s.state} *(bairro, CEP, telefone e horário a confirmar)*`
+      `- **${s.shortLabel}**: ${s.streetAddress}${s.neighborhood ? ` — ${s.neighborhood}` : ""}, ${s.city} - ${s.state}${s.postalCode ? `, CEP ${s.postalCode}` : ""} (${s.reference})${s.hours ? ` · Horário: ${s.hours}` : ""} · [Google Maps](${s.mapsUrl})`
   )
   .join("\n")}
 

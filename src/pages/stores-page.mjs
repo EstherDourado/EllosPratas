@@ -24,9 +24,9 @@ export function buildStoresPage({ siteConfig }) {
 
   const html = `${renderDocumentHead({
     siteConfig,
-    title: "Nossas Lojas em São Paulo | Ellos Pratas — Joias em Prata 925",
+    title: "Nossas Lojas em São Paulo e Guaianases | Ellos Pratas — Prata 925",
     description:
-      "Conheça as duas unidades físicas da Ellos Pratas em São Paulo: Estrada do Lageado Velho, 1013 e Av. Damas Entre Verdes, 86. Joias em prata 925 e alianças personalizadas.",
+      "Visite as duas unidades físicas da Ellos Pratas em São Paulo: Supermercado Rossi em Guaianases (Estr. do Lageado Velho, 1013) e Mercado Higas (Av. Damas Entre Verdes, 86).",
     canonicalPath: "/public/pages/lojas.html",
     root,
     schemas
@@ -48,64 +48,77 @@ ${renderSiteHeader(siteConfig, root)}
           Nossas lojas físicas
         </h1>
         <p class="text-sm text-cinza leading-relaxed mt-4">
-          A Ellos Pratas é uma loja de prata em São Paulo com duas unidades físicas dedicadas a joias em prata 925, colares, pulseiras, anéis, alianças em prata e alianças personalizadas. Além do atendimento presencial, enviamos para todo o Brasil.
+          A Ellos Pratas é uma joalheria especializada em prata 925 em São Paulo, com unidade em <strong>Guaianases (Supermercado Rossi)</strong> e no <strong>Mercado Higas (Av. Damas Entre Verdes, 86)</strong>. Além do atendimento presencial, enviamos para todo o Brasil.
         </p>
       </header>
 
       <div class="space-y-12">
         ${siteConfig.stores
           .map((store) => {
-            const mapUrl =
-              "https://www.google.com/maps/search/?api=1&query=" +
-              encodeURIComponent(`${store.streetAddress}, ${store.city}, ${store.state}`);
             const waStoreUrl = buildWhatsAppUrl(
               siteConfig.channels.whatsappNumber,
-              `Olá! Gostaria de informações e horário de atendimento da ${store.name} (${store.streetAddress}).`
+              `Olá! Gostaria de informações e horário de atendimento da ${store.name} (${store.reference} — ${store.streetAddress}).`
             );
             return `
         <section id="${store.id}" aria-labelledby="heading-${store.id}" class="grid grid-cols-1 lg:grid-cols-12 border border-areia bg-branco rounded-subtle overflow-hidden">
           <div class="lg:col-span-5 aspect-[4/3] lg:aspect-auto bg-areia/60 overflow-hidden">
             <img src="${root}${store.image}" alt="${escapeHtml(store.imageAlt)}" width="${store.imageWidth}" height="${store.imageHeight}" loading="lazy" class="w-full h-full object-cover">
           </div>
-          <div class="lg:col-span-7 p-7 sm:p-10 flex flex-col justify-between">
+          <div class="lg:col-span-7 p-7 sm:p-10 flex flex-col justify-between gap-6">
             <div>
-              <p class="text-[10px] uppercase tracking-editorial text-cinza mb-1.5">Unidade ${store.unitNumber} · ${store.city}</p>
+              <p class="text-[10px] uppercase tracking-editorial text-cinza mb-1.5">Unidade ${store.unitNumber} · ${escapeHtml(store.reference)}</p>
               <h2 id="heading-${store.id}" class="font-serif text-3xl text-preto">${escapeHtml(store.name)}</h2>
 
               <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4 text-xs">
                 <div class="border-b border-areia pb-3">
-                  <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">Endereço</dt>
-                  <dd class="text-preto font-medium">${escapeHtml(store.streetAddress)}</dd>
+                  <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">Localização</dt>
+                  <dd class="text-preto font-medium">${escapeHtml(store.reference)}</dd>
                 </div>
                 <div class="border-b border-areia pb-3">
-                  <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">Cidade / Estado</dt>
-                  <dd class="text-preto font-medium">${store.city} · ${store.state}</dd>
+                  <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">Endereço</dt>
+                  <dd class="text-preto font-medium">${escapeHtml(store.streetAddress)}</dd>
                 </div>
                 <div class="border-b border-areia pb-3">
                   <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">Bairro</dt>
                   <dd class="${store.neighborhood ? "text-preto font-medium" : "text-cinza italic"}">${escapeHtml(store.neighborhood || "A confirmar pela empresa")}</dd>
                 </div>
                 <div class="border-b border-areia pb-3">
-                  <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">CEP</dt>
-                  <dd class="${store.postalCode ? "text-preto font-medium" : "text-cinza italic"}">${escapeHtml(store.postalCode || "A confirmar pela empresa")}</dd>
+                  <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">Cidade / Estado</dt>
+                  <dd class="text-preto font-medium">${store.city} · ${store.state}</dd>
                 </div>
                 <div class="border-b border-areia pb-3">
-                  <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">Telefone da unidade</dt>
-                  <dd class="${store.phone ? "text-preto font-medium" : "text-cinza italic"}">${escapeHtml(store.phone || "A confirmar · Atendimento via WhatsApp oficial")}</dd>
+                  <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">CEP</dt>
+                  <dd class="${store.postalCode ? "text-preto font-medium" : "text-cinza italic"}">${escapeHtml(store.postalCode || "A confirmar pela empresa")}</dd>
                 </div>
                 <div class="border-b border-areia pb-3">
                   <dt class="text-[10px] uppercase tracking-wider text-cinza mb-1">Horário de funcionamento</dt>
                   <dd class="${store.hours ? "text-preto font-medium" : "text-cinza italic"}">${escapeHtml(store.hours || "A confirmar pela empresa")}</dd>
                 </div>
               </dl>
+
+              <!-- Mapa compacto e responsivo -->
+              ${
+                store.mapsEmbedUrl
+                  ? `<div class="mt-6 max-w-md border border-areia rounded-subtle overflow-hidden bg-areia/40">
+                      <iframe
+                        title="Mapa de localização — ${escapeHtml(store.name)}"
+                        src="${escapeHtml(store.mapsEmbedUrl)}"
+                        class="w-full h-44 sm:h-48 border-0 block"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                      ></iframe>
+                    </div>`
+                  : ""
+              }
             </div>
 
-            <div class="mt-8 flex flex-wrap items-center gap-4">
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
               <a href="${waStoreUrl}" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                Falar com a ${escapeHtml(store.shortLabel)}
+                Falar no WhatsApp
               </a>
-              <a href="${mapUrl}" target="_blank" rel="noopener noreferrer" class="btn-outline">
-                Ver no Google Maps
+              <a href="${escapeHtml(store.mapsUrl)}" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                Abrir no Google Maps ↗
               </a>
             </div>
           </div>

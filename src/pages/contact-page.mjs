@@ -74,15 +74,19 @@ ${renderSiteHeader(siteConfig, root)}
               </a>
             </div>
 
-            <div class="p-5 bg-areia/45 border border-areia rounded-subtle space-y-2">
+            <div class="p-5 bg-areia/45 border border-areia rounded-subtle space-y-2.5">
               <p class="text-[10px] uppercase tracking-editorial text-preto">Unidades Físicas · São Paulo</p>
               ${siteConfig.stores
                 .map(
                   (s) =>
-                    `<p class="text-cinza"><strong class="text-preto font-medium">${s.shortLabel}:</strong> ${s.streetAddress}</p>`
+                    `<div class="text-cinza">
+                      <p><strong class="text-preto font-medium">${s.shortLabel}:</strong> ${s.streetAddress}${s.neighborhood ? ` — ${s.neighborhood}` : ""}${s.postalCode ? `, CEP ${s.postalCode}` : ""}</p>
+                      ${s.hours ? `<p class="text-[11px] mt-0.5">${s.hours}</p>` : ""}
+                      <a href="${s.mapsUrl}" target="_blank" rel="noopener noreferrer" class="inline-block text-[11px] text-preto underline mt-0.5">Abrir no Google Maps ↗</a>
+                    </div>`
                 )
                 .join("")}
-              <a href="${root}public/pages/lojas.html" class="inline-block text-preto underline pt-1">Ver página Nossas Lojas</a>
+              <a href="${root}public/pages/lojas.html" class="inline-block text-preto underline pt-1">Ver mapas e detalhes das unidades</a>
             </div>
           </div>
         </div>
