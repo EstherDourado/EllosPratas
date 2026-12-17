@@ -110,15 +110,25 @@
       });
 
       matching.sort((a, b) => {
-        const priceA = Number(a.dataset.price || 0);
-        const priceB = Number(b.dataset.price || 0);
+        const hasA = a.dataset.price !== "" && a.dataset.price !== undefined;
+        const hasB = b.dataset.price !== "" && b.dataset.price !== undefined;
+        const priceA = hasA ? Number(a.dataset.price) : null;
+        const priceB = hasB ? Number(b.dataset.price) : null;
         const newA = a.dataset.new === "true" ? 1 : 0;
         const newB = b.dataset.new === "true" ? 1 : 0;
         const idxA = Number(a.dataset.order || 0);
         const idxB = Number(b.dataset.order || 0);
 
-        if (state.sort === "menor-preco") return priceA - priceB;
-        if (state.sort === "maior-preco") return priceB - priceA;
+        if (state.sort === "menor-preco") {
+          const vA = priceA === null ? Number.POSITIVE_INFINITY : priceA;
+          const vB = priceB === null ? Number.POSITIVE_INFINITY : priceB;
+          return vA - vB || idxA - idxB;
+        }
+        if (state.sort === "maior-preco") {
+          const vA = priceA === null ? Number.NEGATIVE_INFINITY : priceA;
+          const vB = priceB === null ? Number.NEGATIVE_INFINITY : priceB;
+          return vB - vA || idxA - idxB;
+        }
         if (state.sort === "lancamentos") return newB - newA || idxA - idxB;
         return idxA - idxB;
       });

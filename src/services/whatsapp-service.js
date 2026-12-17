@@ -30,14 +30,23 @@
   function buildBagInquiryUrl(items, subtotal) {
     const siteUrl = Ellos.config?.siteUrl || "https://ellospratas.com.br";
     const formatBRL = Ellos.formatters?.formatBRL || ((v) => "R$ " + Number(v).toFixed(2).replace(".", ","));
-    const lines = items.map(
-      (item) =>
-        `• ${item.qty}x ${item.name} (${formatBRL(item.price)}) — ${siteUrl}/public/produto/${item.slug}/`
-    );
+    const lines = items.map((item) => {
+      const priceText =
+        item.price !== null && item.price !== undefined && Number.isFinite(Number(item.price))
+          ? formatBRL(item.price)
+          : "sob consulta";
+      return `• ${item.qty}x ${item.name} (${priceText}) — ${siteUrl}/public/produto/${item.slug}/`;
+    });
+    const hasUnpriced = items.some((i) => i.price === null || i.price === undefined);
+    const totalLine =
+      subtotal > 0
+        ? `\n\nTotal estimado: ${formatBRL(subtotal)}${hasUnpriced ? " (+ peças sob consulta)" : ""}`
+        : "";
     const message =
-      "Olá, Ellos Pratas! Gostaria de consultar disponibilidade e condições para as seguintes peças:\n\n" +
+      "Olá, Ellos Pratas! Gostaria de consultar disponibilidade e valores para as seguintes peças:\n\n" +
       lines.join("\n") +
-      `\n\nTotal estimado: ${formatBRL(subtotal)}\nPoderia me passar mais informações?`;
+      totalLine +
+      "\nPoderia me passar mais informações?";
     return buildDirectUrl(message);
   }
 

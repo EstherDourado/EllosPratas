@@ -96,6 +96,8 @@
       .filter((p) => p.slug !== product.slug && (p.category === product.category || p.gender === product.gender))
       .slice(0, 4);
 
+    const hasPrice = product.price !== null && product.price !== undefined;
+
     container.innerHTML = `
       <nav aria-label="Breadcrumb" class="mb-8 text-[11px] uppercase tracking-[0.12em] text-cinza flex flex-wrap items-center gap-2">
         <a href="${root}index.html" class="hover:text-preto transition-colors">Início</a>
@@ -121,12 +123,16 @@
           <h1 class="font-serif text-3xl sm:text-4xl text-preto leading-tight">${product.name}</h1>
 
           <div class="mt-5 pb-6 border-b border-areia">
-            <div class="flex items-baseline gap-3">
-              ${product.previousPrice ? `<span class="text-sm text-cinza line-through">${formatBRL(product.previousPrice)}</span>` : ""}
-              <span class="text-2xl font-medium text-preto">${formatBRL(product.price)}</span>
-            </div>
-            <p class="text-xs text-cinza mt-1">${product.installments} · Consulte 5% OFF no Pix</p>
-            <p class="text-xs text-preto mt-3 inline-flex items-center gap-2">
+            ${
+              hasPrice
+                ? `<div class="flex items-baseline gap-3">
+                    ${product.previousPrice ? `<span class="text-sm text-cinza line-through">${formatBRL(product.previousPrice)}</span>` : ""}
+                    <span class="text-2xl font-medium text-preto">${formatBRL(product.price)}</span>
+                  </div>
+                  ${product.installments ? `<p class="text-xs text-cinza mt-1">${product.installments}</p>` : ""}`
+                : ""
+            }
+            <p class="text-xs text-preto ${hasPrice ? "mt-3" : ""} inline-flex items-center gap-2">
               <span class="w-1.5 h-1.5 rounded-full bg-preto inline-block"></span>
               ${product.availabilityLabel}
             </p>
@@ -135,12 +141,21 @@
           <p class="text-sm text-cinza leading-relaxed mt-6">${product.description}</p>
 
           <div class="mt-7 flex flex-col gap-3">
-            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn-primary w-full text-center">
-              Comprar pelo WhatsApp
-            </a>
-            <button type="button" data-add-to-bag data-slug="${product.slug}" data-name="${product.name}" data-price="${product.price}" data-image="${product.image}" class="btn-outline w-full">
-              Adicionar à sacola de atendimento
-            </button>
+            ${
+              product.mercadoLivreUrl
+                ? `<a href="${product.mercadoLivreUrl}" target="_blank" rel="noopener noreferrer" class="btn-primary w-full text-center">
+                    Comprar no Mercado Livre ↗
+                  </a>
+                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn-outline w-full text-center">
+                    Tirar dúvidas no WhatsApp
+                  </a>
+                  <button type="button" data-add-to-bag data-slug="${product.slug}" data-name="${product.name}" data-price="${hasPrice ? product.price : ""}" data-image="${product.image}" class="btn-ghost-editorial justify-center pt-1 self-center">
+                    Adicionar à sacola
+                  </button>`
+                : `<button type="button" data-add-to-bag data-slug="${product.slug}" data-name="${product.name}" data-price="" data-image="${product.image}" class="btn-primary w-full">
+                    Adicionar à sacola
+                  </button>`
+            }
           </div>
 
           <div class="mt-8 pt-6 border-t border-areia">
@@ -164,20 +179,30 @@
               </div>
               <div class="grid grid-cols-2 sm:grid-cols-4 gap-x-2.5 sm:gap-5 gap-y-5">
                 ${related
-                  .map(
-                    (r) => `
-                  <article class="group">
-                    <a href="${root}public/produto/${r.slug}/index.html" class="block">
+                  .map((r) => {
+                    const rHasPrice = r.price !== null && r.price !== undefined;
+                    return `
+                  <article class="group flex flex-col">
+                    <a href="${root}public/produto/${r.slug}/index.html" class="block flex-1">
                       <div class="product-card-img-wrap">
                         ${r.isNew ? '<span class="badge-novo">Novo</span>' : ""}
                         <img src="${root}${r.image}" alt="${r.imageAlt}" width="${r.width}" height="${r.height}" loading="lazy" class="product-card-img">
                       </div>
                       <h3 class="font-serif text-[13px] sm:text-lg text-preto mt-2 sm:mt-3 leading-tight sm:leading-snug group-hover:underline line-clamp-2">${r.name}</h3>
-                      <p class="text-xs sm:text-sm font-medium text-preto mt-1">${formatBRL(r.price)}</p>
-                      <p class="text-[9.5px] sm:text-[11px] text-cinza mt-0.5 leading-tight">${r.installments}</p>
+                      ${
+                        rHasPrice
+                          ? `<p class="text-xs sm:text-sm font-medium text-preto mt-1">${formatBRL(r.price)}</p>
+                             ${r.installments ? `<p class="text-[9.5px] sm:text-[11px] text-cinza mt-0.5 leading-tight">${r.installments}</p>` : ""}`
+                          : ""
+                      }
                     </a>
-                  </article>`
-                  )
+                    ${
+                      r.mercadoLivreUrl
+                        ? `<a href="${r.mercadoLivreUrl}" target="_blank" rel="noopener noreferrer" class="mt-2.5 inline-flex items-center justify-center gap-1 w-full border border-preto/80 bg-branco text-preto px-2 py-1.5 text-[9px] sm:text-[10px] font-medium uppercase tracking-[0.08em] rounded-subtle hover:bg-preto hover:text-branco transition-colors">Mercado Livre ↗</a>`
+                        : `<button type="button" data-add-to-bag data-slug="${r.slug}" data-name="${r.name}" data-price="" data-image="${r.image}" class="mt-2.5 inline-flex items-center justify-center w-full border border-preto/80 bg-branco text-preto px-2 py-1.5 text-[9px] sm:text-[10px] font-medium uppercase tracking-[0.08em] rounded-subtle hover:bg-preto hover:text-branco transition-colors">Adicionar à sacola</button>`
+                    }
+                  </article>`;
+                  })
                   .join("")}
               </div>
             </section>`

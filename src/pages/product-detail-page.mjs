@@ -12,6 +12,7 @@ export function buildProductDetailPage({ siteConfig, products, product, productF
   const root = "../../../";
   const canonicalPath = `/public/produto/${product.slug}/`;
   const canonicalUrl = `${siteConfig.siteUrl}${canonicalPath}`;
+  const hasPrice = product.price !== null && product.price !== undefined;
   const waUrl = buildWhatsAppUrl(
     siteConfig.channels.whatsappNumber,
     `Olá! Tenho interesse na peça ${product.name}. Poderia me passar mais informações? Link: ${canonicalUrl}`
@@ -35,6 +36,36 @@ export function buildProductDetailPage({ siteConfig, products, product, productF
       ? "https://schema.org/PreOrder"
       : "https://schema.org/InStock";
 
+  const productSchema = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: product.name,
+    sku: product.id,
+    description: product.description,
+    image: gallery.map((g) => `${siteConfig.siteUrl}/${g.src}`),
+    material: "Prata 925",
+    brand: { "@type": "Brand", name: siteConfig.brandName }
+  };
+
+  if (product.weight) {
+    productSchema.weight = {
+      "@type": "QuantitativeValue",
+      value: product.weight
+    };
+  }
+
+  if (hasPrice) {
+    productSchema.offers = {
+      "@type": "Offer",
+      url: product.mercadoLivreUrl || canonicalUrl,
+      priceCurrency: "BRL",
+      price: Number(product.price).toFixed(2),
+      availability: schemaAvailability,
+      itemCondition: "https://schema.org/NewCondition",
+      seller: { "@type": "Organization", name: siteConfig.brandName }
+    };
+  }
+
   const schemas = [
     getOrganizationSchema(siteConfig),
     getBreadcrumbSchema(siteConfig, [
@@ -43,25 +74,7 @@ export function buildProductDetailPage({ siteConfig, products, product, productF
       { name: product.categoryLabel, path: `/public/${product.category}/` },
       { name: product.name, path: canonicalPath }
     ]),
-    {
-      "@context": "https://schema.org",
-      "@type": "Product",
-      name: product.name,
-      sku: product.id,
-      description: product.description,
-      image: gallery.map((g) => `${siteConfig.siteUrl}/${g.src}`),
-      material: "Prata 925",
-      brand: { "@type": "Brand", name: siteConfig.brandName },
-      offers: {
-        "@type": "Offer",
-        url: canonicalUrl,
-        priceCurrency: "BRL",
-        price: product.price.toFixed(2),
-        availability: schemaAvailability,
-        itemCondition: "https://schema.org/NewCondition",
-        seller: { "@type": "Organization", name: siteConfig.brandName }
-      }
-    }
+    productSchema
   ];
 
   const html = `${renderDocumentHead({
@@ -93,7 +106,7 @@ ${renderSiteHeader(siteConfig, root)}
         <div class="lg:col-span-7">
           <figure class="relative aspect-[4/5] bg-areia/60 overflow-hidden rounded-subtle">
             ${product.isNew ? '<span class="badge-novo">Novo</span>' : ""}
-            ${product.previousPrice ? '<span class="badge-promo">Oferta</span>' : ""}
+            ${hasPrice && product.previousPrice ? '<span class="badge-promo">Oferta</span>' : ""}
             <img
               id="product-main-image"
               src="${root}${gallery[0].src}"
@@ -130,18 +143,24 @@ ${renderSiteHeader(siteConfig, root)}
           </h1>
 
           <div class="mt-5 pb-6 border-b border-areia">
-            <div class="flex items-baseline gap-3">
-              ${
-                product.previousPrice
-                  ? `<span class="text-sm text-cinza line-through">${formatBRL(product.previousPrice)}</span>`
-                  : ""
-              }
-              <span class="text-2xl font-medium text-preto">${formatBRL(product.price)}</span>
-            </div>
-            <p class="text-xs text-cinza mt-1">${escapeHtml(product.installments)}</p>
-            <p class="text-xs text-cinza mt-0.5">Consulte condição de 5% OFF no Pix no atendimento.</p>
-
-            <p class="mt-4 inline-flex items-center gap-2 text-xs text-preto">
+            ${
+              hasPrice
+                ? `<div class="flex items-baseline gap-3">
+                    ${
+                      product.previousPrice
+                        ? `<span class="text-sm text-cinza line-through">${formatBRL(product.previousPrice)}</span>`
+                        : ""
+                    }
+                    <span class="text-2xl font-medium text-preto">${formatBRL(product.price)}</span>
+                  </div>
+                  ${
+                    product.installments
+                      ? `<p class="text-xs text-cinza mt-1">${escapeHtml(product.installments)}</p>`
+                      : ""
+                  }`
+                : ""
+            }
+            <p class="${hasPrice ? "mt-4" : ""} inline-flex items-center gap-2 text-xs text-preto">
               <span class="w-1.5 h-1.5 rounded-full bg-preto inline-block" aria-hidden="true"></span>
               <span>${escapeHtml(product.availabilityLabel)}</span>
             </p>
@@ -152,23 +171,44 @@ ${renderSiteHeader(siteConfig, root)}
           </div>
 
           <div class="mt-7 flex flex-col gap-3">
-            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn-primary w-full">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.45L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/>
-              </svg>
-              <span>Comprar pelo WhatsApp</span>
-            </a>
-            <button
-              type="button"
-              data-add-to-bag
-              data-slug="${product.slug}"
-              data-name="${escapeHtml(product.name)}"
-              data-price="${product.price}"
-              data-image="${product.image}"
-              class="btn-outline w-full"
-            >
-              Adicionar à sacola de atendimento
-            </button>
+            ${
+              product.mercadoLivreUrl
+                ? `<a href="${escapeHtml(product.mercadoLivreUrl)}" target="_blank" rel="noopener noreferrer" class="btn-primary w-full">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                      <path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+                    </svg>
+                    <span>Comprar no Mercado Livre</span>
+                    <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                  </a>
+                  <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn-outline w-full">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                      <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.45L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/>
+                    </svg>
+                    <span>Tirar dúvidas no WhatsApp</span>
+                  </a>
+                  <button
+                    type="button"
+                    data-add-to-bag
+                    data-slug="${product.slug}"
+                    data-name="${escapeHtml(product.name)}"
+                    data-price="${hasPrice ? product.price : ""}"
+                    data-image="${product.image}"
+                    class="btn-ghost-editorial justify-center pt-1 self-center"
+                  >
+                    Adicionar à sacola
+                  </button>`
+                : `<button
+                    type="button"
+                    data-add-to-bag
+                    data-slug="${product.slug}"
+                    data-name="${escapeHtml(product.name)}"
+                    data-price=""
+                    data-image="${product.image}"
+                    class="btn-primary w-full"
+                  >
+                    Adicionar à sacola
+                  </button>`
+            }
           </div>
 
           <section aria-labelledby="heading-specs" class="mt-9 pt-6 border-t border-areia">

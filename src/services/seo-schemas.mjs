@@ -135,7 +135,7 @@ ${categories.map((c) => `- [${c.name}](${siteUrl}/public/${c.slug}/): ${c.editor
 ${products
   .map(
     (p) =>
-      `- [${p.name}](${siteUrl}/public/produto/${p.slug}/) — ${formatBRL(p.price)} (${p.categoryLabel}, Prata 925): ${p.shortDescription}`
+      `- [${p.name}](${siteUrl}/public/produto/${p.slug}/) — ${p.price !== null && p.price !== undefined ? formatBRL(p.price) : "Sob consulta"} (${p.categoryLabel}, Prata 925): ${p.shortDescription}`
   )
   .join("\n")}
 
@@ -186,16 +186,17 @@ ${stores
     <link>${siteUrl}</link>
     <description>Joias em prata 925, colares, pulseiras, brincos, anéis e alianças personalizadas. De São Paulo para todo o Brasil.</description>
 ${products
+  .filter((p) => p.price !== null && p.price !== undefined)
   .map(
     (p) => `    <item>
       <g:id>${p.id}</g:id>
       <g:title>${escapeHtml(p.name)} em Prata 925 — Ellos Pratas</g:title>
       <g:description>${escapeHtml(p.description)}</g:description>
-      <g:link>${siteUrl}/public/produto/${p.slug}/</g:link>
+      <g:link>${p.mercadoLivreUrl || `${siteUrl}/public/produto/${p.slug}/`}</g:link>
       <g:image_link>${siteUrl}/${p.image}</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>${p.availability === "MadeToOrder" ? "preorder" : "in_stock"}</g:availability>
-      <g:price>${p.price.toFixed(2)} BRL</g:price>
+      <g:price>${Number(p.price).toFixed(2)} BRL</g:price>
       <g:brand>Ellos Pratas</g:brand>
       <g:material>Prata 925</g:material>
       <g:product_type>Joias &gt; ${escapeHtml(p.categoryLabel)}</g:product_type>

@@ -76,7 +76,7 @@
               <img src="${root}${p.image}" alt="${p.name}" width="44" height="55" class="w-11 h-14 object-cover bg-areia rounded-subtle shrink-0">
               <div class="min-w-0 flex-1">
                 <p class="font-serif text-base text-preto truncate">${p.name}</p>
-                <p class="text-[11px] text-cinza uppercase tracking-wider">${p.categoryLabel} · ${formatBRL(p.price)}</p>
+                <p class="text-[11px] text-cinza uppercase tracking-wider">${p.categoryLabel} · ${p.price !== null && p.price !== undefined ? formatBRL(p.price) : "Sob consulta"}</p>
               </div>
             </a>
           `

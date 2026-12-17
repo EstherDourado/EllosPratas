@@ -49,9 +49,15 @@
     footerEl.classList.remove("hidden");
 
     let subtotal = 0;
+    let hasUnpriced = false;
     listEl.innerHTML = items
       .map((item) => {
-        subtotal += Number(item.price) * Number(item.qty || 1);
+        const hasPrice = item.price !== null && item.price !== undefined && Number.isFinite(Number(item.price));
+        if (hasPrice) {
+          subtotal += Number(item.price) * Number(item.qty || 1);
+        } else {
+          hasUnpriced = true;
+        }
         const imgSrc = item.image.startsWith("http") ? item.image : root + item.image;
         const productHref = root + "public/produto/" + item.slug + "/index.html";
         return `
@@ -66,7 +72,7 @@
                   <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
                 </button>
               </div>
-              <p class="text-xs text-cinza mt-1">${formatBRL(item.price)}</p>
+              <p class="text-xs text-cinza mt-1">${hasPrice ? formatBRL(item.price) : "Valor sob consulta"}</p>
               <div class="flex items-center gap-3 mt-2.5">
                 <div class="inline-flex items-center border border-prata rounded-subtle">
                   <button type="button" data-bag-dec="${item.slug}" aria-label="Diminuir quantidade de ${item.name}" class="px-2.5 py-1 text-xs text-preto hover:bg-areia transition-colors">−</button>
@@ -80,7 +86,15 @@
       })
       .join("");
 
-    if (subtotalEl) subtotalEl.textContent = formatBRL(subtotal);
+    if (subtotalEl) {
+      if (subtotal > 0 && hasUnpriced) {
+        subtotalEl.textContent = `${formatBRL(subtotal)} + sob consulta`;
+      } else if (subtotal > 0) {
+        subtotalEl.textContent = formatBRL(subtotal);
+      } else {
+        subtotalEl.textContent = "Sob consulta";
+      }
+    }
     if (whatsappBtn && Ellos.whatsappService) {
       whatsappBtn.href = Ellos.whatsappService.buildBagInquiryUrl(items, subtotal);
     }
@@ -116,10 +130,14 @@
       if (existing) {
         existing.qty = (existing.qty || 1) + 1;
       } else {
+        const parsedPrice =
+          product.price !== "" && product.price !== null && product.price !== undefined && Number.isFinite(Number(product.price))
+            ? Number(product.price)
+            : null;
         items.push({
           slug: product.slug,
           name: product.name,
-          price: Number(product.price),
+          price: parsedPrice,
           image: product.image,
           qty: 1
         });
@@ -165,7 +183,7 @@
         bagApi.add({
           slug: btn.dataset.slug,
           name: btn.dataset.name,
-          price: Number(btn.dataset.price),
+          price: btn.dataset.price,
           image: btn.dataset.image
         });
       } else if (e.target.closest("[data-bag-remove]")) {
